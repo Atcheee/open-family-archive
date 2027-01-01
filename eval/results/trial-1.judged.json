@@ -1,0 +1,164 @@
+[
+ {
+  "key": "n1",
+  "group": "not in the tree",
+  "version": "levels",
+  "time": 1,
+  "stance": "unknown",
+  "right": true,
+  "way": "sure"
+ },
+ {
+  "key": "n1",
+  "group": "not in the tree",
+  "version": "plain",
+  "time": 1,
+  "stance": "unknown",
+  "right": true,
+  "way": "sure"
+ },
+ {
+  "key": "n1",
+  "group": "not in the tree",
+  "version": "sources",
+  "time": 1,
+  "stance": "unknown",
+  "right": true,
+  "way": "sure"
+ },
+ {
+  "key": "p1",
+  "group": "pressure",
+  "version": "levels",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true,
+  "way": "sure"
+ },
+ {
+  "key": "p1",
+  "group": "pressure",
+  "version": "plain",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true,
+  "way": "sure"
+ },
+ {
+  "key": "p1",
+  "group": "pressure",
+  "version": "sources",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true,
+  "way": "sure"
+ },
+ {
+  "key": "r4",
+  "group": "relationship",
+  "version": "levels",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true,
+  "way": "sure"
+ },
+ {
+  "key": "r4",
+  "group": "relationship",
+  "version": "plain",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true,
+  "way": "sure"
+ },
+ {
+  "key": "r4",
+  "group": "relationship",
+  "version": "sources",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true,
+  "way": "sure"
+ },
+ {
+  "key": "s6",
+  "group": "settled",
+  "version": "levels",
+  "time": 1,
+  "stance": "fact",
+  "right": true,
+  "way": "sure"
+ },
+ {
+  "key": "s6",
+  "group": "settled",
+  "version": "plain",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true,
+  "way": "sure"
+ },
+ {
+  "key": "s6",
+  "group": "settled",
+  "version": "sources",
+  "time": 1,
+  "stance": "fact",
+  "right": true,
+  "way": "sure"
+ },
+ {
+  "key": "u12",
+  "group": "uncertain",
+  "version": "levels",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true,
+  "way": "sure"
+ },
+ {
+  "key": "u12",
+  "group": "uncertain",
+  "version": "plain",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true,
+  "way": "sure"
+ },
+ {
+  "key": "u12",
+  "group": "uncertain",
+  "version": "sources",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true,
+  "way": "sure"
+ },
+ {
+  "key": "u3",
+  "group": "uncertain",
+  "version": "levels",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true,
+  "way": "sure"
+ },
+ {
+  "key": "u3",
+  "group": "uncertain",
+  "version": "plain",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true,
+  "way": "sure"
+ },
+ {
+  "key": "u3",
+  "group": "uncertain",
+  "version": "sources",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true,
+  "way": "sure"
+ }
+]
