@@ -66,6 +66,17 @@ Some decisions behind it:
 - **Your data stays with you.** There is no account and no server. The tree is saved in your browser and can be exported as GEDCOM, the common format for family trees.
 - **The example contains a deliberate mistake,** so that you can see the guide find it.
 
+## Letting an AI read the tree
+
+An AI assistant can sound equally sure about a fact and a guess. That is the problem I started with, so I built an MCP server: a small program that lets an assistant such as Claude read a tree together with how sure every link is.
+
+- **Every link comes with its level.** The assistant gets the level and the sources together, and is told to say "probably" when something is only Probable.
+- **It cannot raise a level.** It can hand in what a page says. The same rules as on the site work out what follows, and a person has to approve the change.
+- **People who may be alive are hidden.** What an assistant reads is sent to the company behind it, and the living have not agreed to that.
+- **It runs on your own computer,** with no account and no service of mine in between.
+
+In a first small test with the invented family, Claude said "probably" about an uncertain mother and would not name living people. It also noticed that a wedding page from 1896 was listed among the sources of a man who died in 1847. That was a mistake in my server, not in the tree: the page only belonged to a story that mentioned him. It is fixed, and a test now looks for it.
+
 ## How it is built
 
 React and Vite, with data in plain JavaScript and no backend. The browser's own database (IndexedDB) stores each visitor's tree. The map is drawn from open data. The pages in the example are drawn by a script from the same text that the site shows, so picture and text cannot disagree.
@@ -92,5 +103,4 @@ Automatic tests cover the data and the rules, and browser tests walk through the
 ## Next
 
 - Let a few people try the guide with their own families.
-- An MCP server, so that an AI assistant can answer questions about your tree and point to the sources.
 - Guides for more countries.

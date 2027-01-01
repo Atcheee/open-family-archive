@@ -93,12 +93,14 @@ export class Tree {
   }
   show(p) {
     if(this.hidden(p)) return {...this.brief(p),note:'This person may be alive. Nothing more is shown. The owner of the tree can start the server with --include-living.',parents:this.parents(p)}
-    const events=(links(this.db).events.get(p.id)||[]).filter(e=>!e.story&&!e.people.some(id=>{const q=find(this.db.people,id);return q&&this.hidden(q)})),records=linked(this.db,p.id),open=records.filter(r=>!this.closedSource(r)),s=nextStep(this.db,p.id)
+    const events=(links(this.db).events.get(p.id)||[]).filter(e=>!e.story&&!e.people.some(id=>{const q=find(this.db.people,id);return q&&this.hidden(q)})),records=linked(this.db,p.id),open=records.filter(r=>!this.closedSource(r)),told=new Set((links(this.db).events.get(p.id)||[]).filter(e=>!e.story).flatMap(e=>e.records||[])),own=r=>r.people.includes(p.id)||told.has(r.id),near=open.filter(r=>!own(r)),s=nextStep(this.db,p.id)
     return {...this.brief(p),level_means:statusMeaning(standing(p))||'Nobody has said how sure this is.',
       parents:this.parents(p),children:(links(this.db).children.get(p.id)||[]).map(c=>this.brief(c)),
       events:events.map(e=>({what:val(e.title),...e.date&&{date:e.date},...e.place&&{place:e.place}})),
       ...p.story&&{story:this.clean(p.story)},...p.facts&&{facts:this.clean(p.facts).split('\n')},...p.proof&&{how_the_parents_are_known:this.clean(p.proof).split('\n')},...p.notes&&{notes:this.clean(p.notes)},
-      sources:open.map(r=>this.source(r)),...records.length>open.length&&{withheld:`${records.length-open.length} source(s) name somebody who may be alive`},
+      sources:open.filter(own).map(r=>this.source(r)),
+      // A page can stand beside somebody only because a story mentions them both. It proves nothing about this person.
+      ...near.length&&{pages_about_others:{note:'These belong to a story that mentions this person. They do not name this person and prove nothing about them.',sources:near.map(r=>this.source(r))}},...records.length>open.length&&{withheld:`${records.length-open.length} source(s) name somebody who may be alive`},
       ...s.key!=='done'&&{next_step:this.step(s)}}
   }
   parents(p) {return Object.fromEntries(['father','mother'].map(k=>{const q=find(this.db.people,p[k]);return [k,q?{...this.brief(q),this_link:this.level(standingUp(q,p))}:null]}))}

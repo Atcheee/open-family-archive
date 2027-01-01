@@ -82,6 +82,11 @@ test('a link is told with its level, its reason and its sources', async () => {
   const lead = await call('what_proves', { child: await id('Sven Hjelm'), parent: await id('Lars Hjelm') }); assert.match(lead.say, /not been checked/)
   assert.equal((await call('what_proves', { child: await id('Sven Hjelm'), parent: await id('Jon Hjelm') })).child.name, 'Jon Hjelm', 'the wrong way round is turned')
 })
+test('a page that only shares a story with somebody is not given as their source', async () => {
+  const { call } = await connect(new Tree()), r = await call('get_person', { person: await handleOf(call, 'Sven Hjelm') }), titles = l => l.map(x => x.title)
+  assert.ok(!titles(r.sources).includes('The soldier marries the farmer’s daughter')); assert.ok(titles(r.pages_about_others.sources).includes('The soldier marries the farmer’s daughter')); assert.match(r.pages_about_others.note, /prove nothing/)
+  for (const p of seed.people) { const x = await call('get_person', { person: 'P' + (seed.people.indexOf(p) + 1) }); for (const s of x.sources || []) { const rec = seed.records[+s.source.slice(1) - 1]; assert.ok(rec.people.includes(p.id) || seed.events.some(e => !e.story && e.people.includes(p.id) && e.records?.includes(rec.id)), `${p.id} ${rec.id}`) } }
+})
 test('relationships in words, with the weakest step', async () => {
   const { call } = await connect(new Tree()), how = async (a, b) => call('explain_relationship', { a: await handleOf(call, a), b: await handleOf(call, b) })
   for (const [a, b, words] of [['Sven Hjelm', 'Jon Hjelm', 'the father of'], ['Jon Hjelm', 'Ulrika Svensdotter', 'a brother or sister of'], ['August Almlöv', 'Tilda Jöransdotter', 'a second cousin of'], ['Gottfrid Almlöv', 'Rune Almlöv', 'an uncle or aunt of'], ['Rune Almlöv', 'Gottfrid Almlöv', 'a nephew or niece of'], ['Johannes Torkelsson', 'Edvard Almlöv', 'a paternal grandfather of'], ['Jon Hjelm', 'Tilda Jöransdotter', 'a great-uncle or aunt of'], ['Stina Kajsa Jonsdotter', 'Tilda Jöransdotter', 'a first cousin once removed of']]) assert.equal((await how(a, b)).how.replace(a, '').replace(b + '.', '').trim(), 'is ' + words, `${a} and ${b}`)
