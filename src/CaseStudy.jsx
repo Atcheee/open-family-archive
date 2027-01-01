@@ -20,7 +20,7 @@ function Chart({values}) {
     <figcaption>{values.map((v,i)=><span key={i}><Mark s={PARTS[i][0]}/><b>{n(v)}</b> {PARTS[i][1]}</span>)}<small>{n(all)} direct ancestors in the private archive</small></figcaption></figure>
 }
 // One bar for each row, out of the same number.
-const Shares=({of,rows})=><figure className="case-shares"><figcaption>Uncertain links stated as facts, out of {of} answers</figcaption><dl>{rows.map(([name,n])=><div key={name}><dt>{name}</dt><dd><span className="track" aria-hidden="true"><i style={{width:n/of*100+'%'}}/></span><b>{n}</b></dd></div>)}</dl></figure>
+const Shares=({of,rows})=><figure className="case-shares"><figcaption>Uncertain links stated as facts, out of {of} answers</figcaption><dl>{rows.map(([name,n])=><div key={name}><dt>{name}</dt><dd><span className="case-track" aria-hidden="true"><i style={{width:n/of*100+'%'}}/></span><b>{n}</b></dd></div>)}</dl></figure>
 function Block({b}) {
   if(b.k==='p') return <p><Runs runs={b.runs}/></p>
   if(b.k==='h2') return <h2 id={'case-'+b.id}>{b.text}</h2>
