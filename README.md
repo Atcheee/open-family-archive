@@ -8,6 +8,7 @@ A family tree that shows how sure each link is, and why. Work in progress.
 - Says what to look for next about each person, which book can answer it, and changes the level by the answers the visitor gives about the page.
 - Opens GEDCOM files from other programs and exports them again.
 - English and Swedish.
+- An MCP server that lets an AI assistant read the tree with how sure every link is: see [mcp/README.md](mcp/README.md).
 - No account and no server. What a visitor adds stays in their own browser, and can be saved to a file.
 
 The example family is invented.

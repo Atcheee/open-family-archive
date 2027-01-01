@@ -7,7 +7,7 @@ import { chromium } from 'playwright-core'
 import { createServer } from 'vite'
 import { pictures } from './drawings.mjs'
 
-const vite = await createServer({ server: { middlewareMode: true, ws: false }, appType: 'custom', logLevel: 'error', optimizeDeps: { noDiscovery: true } })
+const vite = await createServer({ configFile: false, server: { middlewareMode: true, ws: false }, appType: 'custom', logLevel: 'error', optimizeDeps: { noDiscovery: true } })
 const { SOURCES } = await vite.ssrLoadModule('/src/archive.js')
 await vite.close()
 const only = process.argv.slice(2), list = SOURCES.filter(r => !only.length || only.includes(r.id))

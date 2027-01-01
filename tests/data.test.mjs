@@ -3,7 +3,7 @@ import test, { after } from 'node:test'
 import assert from 'node:assert/strict'
 import { createServer } from 'vite'
 
-const vite = await createServer({ server: { middlewareMode: true, ws: false }, appType: 'custom', logLevel: 'error', optimizeDeps: { noDiscovery: true } })
+const vite = await createServer({ configFile: false, server: { middlewareMode: true, ws: false }, appType: 'custom', logLevel: 'error', optimizeDeps: { noDiscovery: true } })
 after(() => vite.close())
 const { seed, sv, archiveKey, SOURCES } = await vite.ssrLoadModule('/src/archive.js')
 const { checked, lineage, standing } = await vite.ssrLoadModule('/src/model.js')
