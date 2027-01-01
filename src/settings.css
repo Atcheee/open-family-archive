@@ -1,0 +1,42 @@
+/* The settings of the tree on a phone (TreeSettings.jsx). */
+.tree-options .done{flex:none;overflow-wrap:normal;white-space:nowrap;min-height:44px;padding:0 20px;border-radius:22px;background:var(--accent);color:var(--paper);font-weight:560;text-decoration:none}
+.set-group{margin-top:20px}.set-group:first-of-type{margin-top:8px}
+.set-group>h3{margin:0 0 8px;font:480 1.2rem/1.25 var(--serif)}
+.set-rows{--row-line:color-mix(in srgb,var(--ink) 15%,transparent);overflow:hidden;border-radius:14px;background:var(--tint)}
+.set-rows>*{position:relative;margin:0}
+.set-rows>*+*:before{content:'';position:absolute;z-index:1;inset:0 16px auto;border-top:1px solid var(--row-line);pointer-events:none}
+.set-note{margin:9px 4px 0}.set-note .mark{width:13px;height:13px;margin-right:7px}.set-note small{font-size:.92rem;line-height:1.45}
+/* One row: its name, what is chosen, and a sign. */
+.set-rows :is(.fold>summary,.side,.legend-line,.set-row,.open-all){display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;height:auto;min-height:58px;padding:9px 16px;border:0;border-radius:0;background:none;color:var(--ink);font:500 1rem/1.35 var(--sans);text-align:left;white-space:normal}
+.set-rows :is(.fold>summary,.side,.legend-line,.set-row,.open-all)>svg{flex:none;width:19px;height:19px;color:var(--accent)}
+.set-rows :is(.fold>summary,.side,.legend-line)>svg:last-child{width:16px;height:16px;transition:rotate var(--ease)}
+.set-rows :is(.fold[open]>summary,.side[aria-expanded=true],.legend-line[aria-expanded=true])>svg:last-child{rotate:180deg}
+.set-rows :is(summary,button):active{background:color-mix(in srgb,var(--ink) 7%,transparent)}
+.set-rows :is(summary,button,input):focus-visible{outline:2.5px solid var(--accent);outline-offset:-3px;border-radius:12px}
+.set-rows .set-name{display:block;min-width:0}.set-name>span{display:block;font-weight:500}.set-rows .set-name>small{display:block;margin:2px 0 0;color:var(--accent);font-size:.94rem;line-height:1.35}
+.set-rows .set-name .mark{width:15px;height:15px;margin:3px 7px 0 0}
+.set-rows .zoom-row{display:flex;align-items:center;justify-content:space-between;min-height:58px;padding:6px 10px 6px 16px;font-weight:500}.set-rows .zoom{gap:8px}
+.set-rows .round{width:44px;height:44px;background:var(--paper);color:var(--ink)}
+.set-rows .round:active{background:var(--chosen)}
+.set-rows .open-all:after{content:'+';flex:none;width:19px;color:var(--accent);font-size:1.4rem;line-height:1;text-align:center}.set-rows .open-all[aria-pressed=true]:after{content:'−'}
+/* What a row opens lies on paper inside the field, so that it is seen where it begins and ends. */
+.set-rows :is(.fold>div,.legend-card),.set-rows .side-drop>.side-menu{margin:0 6px 6px;padding:8px;border-radius:10px;background:var(--paper)}
+.set-rows .fold{border:0}.set-rows .fold small{font-size:.92rem}
+.set-rows .pop.legend-card{position:static;width:auto;min-width:0;max-height:none;padding:10px 14px;box-shadow:none}.set-rows .legend-card :is(p,small){font-size:1rem}
+.set-rows .side-field.inline{margin:0;border:0;border-radius:0;background:none}.set-rows .side-field.inline .side-menu:is(:before,:after){display:none}
+.set-rows .side-field.inline .side-drop{display:block;animation:none}
+.set-rows .side-menu button{padding:6px 10px}.set-rows .side-menu .inner{padding-left:28px}
+.set-rows .trust-choice button{padding:11px 12px}.set-rows .trust-choice button[aria-pressed=true]{background:var(--tint)}
+.set-rows .ways{padding:12px 16px 4px}.set-rows .ways small{padding:0 0 4px;color:var(--ink);font:500 1rem/1.35 var(--sans)}
+.set-rows .segments{padding:4px 16px}
+/* How far back. */
+.set-rows .gens{display:block;padding:14px 10px 6px}
+.gens>p{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:0 6px;font-weight:500}.gens-now{font:480 1.4rem/1.1 var(--serif);font-variant-numeric:tabular-nums}
+.gens-pull{display:flex;align-items:center;gap:12px;margin-top:10px}
+.set-rows .gens-pull input{--thumb:28px;padding:0;border:0;border-radius:3px;flex:1;min-width:0;height:44px;margin:0;appearance:none;-webkit-appearance:none;background:none;cursor:pointer;touch-action:pan-y}
+.gens-pull input::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(var(--accent),var(--accent)) 0/calc(var(--thumb)/2 + (100% - var(--thumb))*var(--at)) 100% no-repeat,var(--rule)}
+.gens-pull input::-moz-range-track{height:6px;border-radius:3px;background:var(--rule)}.gens-pull input::-moz-range-progress{height:6px;border-radius:3px;background:var(--accent)}
+.gens-pull input::-webkit-slider-thumb{-webkit-appearance:none;width:var(--thumb);height:var(--thumb);margin-top:-11px;border:3px solid var(--tint);border-radius:50%;background:var(--accent)}
+.gens-pull input::-moz-range-thumb{width:22px;height:22px;border:3px solid var(--tint);border-radius:50%;background:var(--accent)}
+.set-rows .every{display:block;width:100%;min-height:44px;color:var(--accent);font-weight:500;text-align:center}
+.tree-options .set-rows .sides-brief small{font-size:clamp(.78rem,3.6vw,1rem);overflow-wrap:normal}

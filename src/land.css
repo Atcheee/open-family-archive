@@ -1,0 +1,22 @@
+/* The land on the map and its names. The lines are drawn by geography.js, which reads these colours; the sizes of the letters are also in TYPE there, because it has to know how wide a name is. */
+:root {
+  --map-shore: #a9b0a6; --map-river: #c3cac4; --map-country: #8d887b; --map-region: #b3ac9b; --map-parish: #d3ccbb; --map-water-ink: #4f5f68;
+}
+@media screen and (prefers-color-scheme: dark) { :root {
+  --map-shore: #56666c; --map-river: #35434a; --map-country: #928b7a; --map-region: #6d675a; --map-parish: #45423a; --map-water-ink: #93a7b0;
+} }
+.places-land { position: absolute; inset: 0; display: block; width: 100%; height: 100%; pointer-events: none; }
+.land-name { animation: appear var(--ease); }
+.land-name text { fill: var(--muted); stroke: var(--page); stroke-width: 3px; stroke-linejoin: round; paint-order: stroke; text-anchor: middle; }
+.land-country text { fill: var(--soft); font: 500 14px var(--serif); letter-spacing: 2.6px; }
+.land-region text { font: 600 11px var(--sans); letter-spacing: 1.1px; }
+.land-province text { font: italic 400 18px var(--serif); letter-spacing: .6px; }
+.land-parish text { font: 400 12px var(--sans); }
+/* A town is a small open ring, never a filled disc with a number like a place of the archive. */
+.land-town text { font: 400 12px var(--sans); fill: var(--soft); }
+.land-town circle { fill: var(--page); stroke: var(--soft); stroke-width: 1.2; }
+.land-sea text, .land-lake text { fill: var(--map-water-ink); stroke: var(--water); }
+.land-sea text { font: italic 400 14px var(--serif); letter-spacing: .7px; }
+.land-lake text { font: italic 400 13px var(--serif); letter-spacing: .2px; }
+/* The sign that these styles are in force; load.jsx looks for it. */
+:root{--has-land:1}

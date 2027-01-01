@@ -1,0 +1,141 @@
+/* The map. Colours come from styles.css. */
+.places-root { position: absolute; inset: 0; }
+/* What a finger may do. On the map, the controls and the head of the panel the browser does nothing by itself; the panel scrolls. The root says nothing: Safari takes the strictest of all
+   the elements around the one that is touched, so 'none' there would stop the panel as well. The map covers the root completely. See also touchguard.js. */
+.places-root button { touch-action: manipulation; }
+.places-toolbar, .places-sheet-top { touch-action: none; }
+.places-sheet, .places-sheet-scroll { touch-action: pan-x pan-y; }
+.places-compact :is(.places-sheet, .places-sheet-scroll) { touch-action: pan-y; }
+
+.places-map {
+  position: absolute; inset: 0; overflow: hidden;
+  background: var(--water); cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+}
+.places-map:focus-visible { outline-offset: -4px; }
+.places-map.places-dragging { cursor: grabbing; }
+.places-geography { position: absolute; inset: 0; display: block; pointer-events: none; }
+
+/* A place is a quiet dot with its number of people. */
+.places-marker {
+  position: absolute; display: grid; width: 44px; height: 44px; place-items: center;
+  transform: translate(-50%, -50%); font-size: 12.5px; font-variant-numeric: tabular-nums;
+}
+.places-marker-count {
+  display: grid; min-width: 26px; height: 26px; padding: 0 6px; place-items: center; border-radius: 13px;
+  background: var(--count); color: var(--paper); transition: background var(--ease);
+}
+.places-marker .places-marker-count { background: var(--count); }
+.places-marker-cluster .places-marker-count { min-width: 34px; height: 34px; border-radius: 17px; background: var(--accent); }
+.places-marker:hover .places-marker-count,
+.places-marker[aria-current='location'] .places-marker-count { background: var(--ink); }
+.places-marker-name {
+  position: absolute; display: block; overflow: hidden; padding: 0 5px;
+  color: var(--soft); font: 14px/18px var(--serif); text-overflow: ellipsis; white-space: nowrap;
+}
+
+/* Controls */
+.places-toolbar { position: absolute; right: var(--pad); bottom: 18px; z-index: 4; display: flex; gap: 6px; }
+.places-pill { display: flex; border-radius: 24px; background: var(--page); }
+.places-control {
+  display: inline-flex; min-width: 44px; height: 44px; align-items: center; justify-content: center;
+  gap: 8px; padding: 0 12px; border-radius: 22px; color: var(--soft); white-space: nowrap;
+}
+.places-control:hover:not(:disabled),
+.places-control[aria-expanded='true'],
+.places-control[aria-pressed='true'] { background: var(--tint); }
+
+.places-year-panel {
+  position: absolute; right: 0; bottom: 54px; width: min(290px, calc(100vw - 32px));
+  padding: 18px 20px 20px; border-radius: 16px; background: var(--paper); box-shadow: var(--veil);
+}
+.places-year-title, .places-year-fields { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.places-year-title { margin-bottom: 8px; }
+.places-year-title strong { font: 420 18px var(--serif); }
+.places-year-title button { min-height: 40px; color: var(--accent); }
+.places-year-fields label { display: grid; flex: 1; gap: 5px; min-width: 0; color: var(--muted); font-size: 13px; }
+
+/* Side sheet */
+.places-sheet {
+  position: absolute; z-index: 20; inset: 0 0 0 auto; display: flex; width: min(480px, 48%); flex-direction: column;
+  overflow: hidden; background: var(--paper); box-shadow: var(--veil); animation: appear var(--ease);
+}
+.places-sheet-top { display: flex; min-height: 60px; flex-shrink: 0; align-items: center; justify-content: space-between; padding: 10px 22px 0 36px; }
+.places-sheet-back { display: inline-flex; min-height: 44px; align-items: center; gap: 8px; color: var(--accent); }
+.places-sheet-close { display: inline-flex; width: 44px; height: 44px; align-items: center; justify-content: center; margin-left: auto; border-radius: 50%; color: var(--soft); }
+.places-sheet-close:hover { background: var(--tint); }
+.places-sheet-scroll { flex: 1; overflow: auto; padding: 0 36px 48px; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+.places-sheet-heading { padding: 0 0 20px; }
+.places-sheet-heading h2 { font-size: 32px; }
+.places-sheet-heading p { margin-top: 8px; color: var(--muted); font-size: 14px; }
+.places-inline-action { display: inline-flex; min-height: 44px; align-items: center; gap: 7px; color: var(--accent); }
+.places-inline-action:hover { text-decoration: underline; text-underline-offset: 4px; }
+.places-sheet-actions { display: flex; flex-wrap: wrap; gap: 0 24px; margin-top: 4px; }
+.places-sheet .places-year-panel { position: static; width: 100%; margin-top: 8px; background: var(--tint); box-shadow: none; }
+
+.places-records { padding-bottom: 20px; }
+.places-records h3 { margin: 0 0 10px; }
+.places-records h3 span, .places-detail-filter span { margin-left: 3px; color: var(--muted); font: 13px var(--sans); }
+.places-record-strip { display: grid; grid-auto-columns: 116px; grid-auto-flow: column; gap: 12px; overflow: auto hidden; padding: 3px 0 7px; scrollbar-width: none; }
+.places-record-tile { display: flex; min-width: 0; flex-direction: column; gap: 7px; font-size: 13px; line-height: 1.35; }
+.places-record-tile > span:last-child { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow-wrap: anywhere; }
+.places-record-image { position: relative; display: grid; width: 100%; aspect-ratio: 4 / 3; place-items: center; overflow: hidden; border-radius: 6px; background: var(--tint); color: var(--muted); }
+.places-record-image img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 0 0; }
+
+.places-detail-filter { display: flex; gap: 26px; }
+.places-detail-filter button { position: relative; height: 44px; color: var(--muted); }
+.places-detail-filter button[aria-pressed='true'] { color: var(--ink); }
+.places-detail-filter button[aria-pressed='true']::after { content: ''; position: absolute; inset: auto 0 8px; height: 1.5px; background: var(--accent); }
+
+.places-directory, .places-people { margin: 0; padding: 0; list-style: none; }
+.places-directory li { display: flex; flex-wrap: wrap; align-items: center; column-gap: 12px; }
+.places-directory-place, .places-people button { display: flex; min-width: 0; min-height: 56px; flex: 1 1 180px; align-items: center; gap: 13px; padding: 8px 0; }
+.places-people button { width: 100%; }
+.places-directory-place:hover strong, .places-people button:hover strong, .places-event summary:hover strong { color: var(--accent); }
+.places-directory-place > svg, .places-people button > svg, .places-event summary > svg { color: var(--grey); }
+.places-directory-copy, .places-person-name { display: flex; min-width: 0; flex: 1; flex-direction: column; gap: 2px; }
+.places-directory-copy strong, .places-person-name strong, .places-event summary strong { font: 420 17px/1.35 var(--serif); overflow-wrap: anywhere; }
+.places-event-date { color: var(--muted); font-size: 13px; }
+.places-events, .places-people { margin-top: 8px; }
+/* Hundreds of events may share a place: those outside the screen are skipped by the browser. */
+.places-event, .places-people li, .places-directory li { content-visibility: auto; contain-intrinsic-size: auto 60px; }
+.places-few { display: block; }
+.places-event summary small { grid-column: 1; color: var(--muted); font: .9rem/1.35 var(--sans); }
+.places-event summary em { grid-area: 1 / 2 / span 2; font: 420 17px/1.35 var(--serif); font-variant-numeric: tabular-nums; }
+.places-event summary { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 1px 12px; min-height: 60px; padding: 9px 0; cursor: pointer; list-style: none; }
+.places-event summary::-webkit-details-marker { display: none; }
+.places-event summary strong { grid-column: 1; }
+.places-event summary svg { grid-row: 1 / span 2; grid-column: 3; transition: rotate var(--ease); }
+.places-event[open] summary svg { rotate: 180deg; }
+.places-event-body { padding: 0 0 18px; }
+.places-event-body p { margin: 0 0 8px; color: var(--soft); font: 17px/1.6 var(--serif); }
+.places-event-links { display: flex; flex-wrap: wrap; gap: 0 20px; }
+.places-event-links button { display: inline-flex; min-height: 40px; align-items: center; gap: 6px; color: var(--accent); }
+.places-event-links button:hover { text-decoration: underline; text-underline-offset: 4px; }
+.places-empty { margin: 6px 0 0; color: var(--muted); }
+
+.places-compact .places-toolbar { right: 12px; left: 12px; bottom: 10px; justify-content: space-between; }
+.places-compact .places-sheet { inset: 34% 0 0; width: auto; border-radius: 18px 18px 0 0; }
+.places-compact .places-sheet-top { min-height: 52px; padding: 6px 10px 0 20px; }
+.places-compact .places-sheet-scroll { padding-inline: 20px; }
+.places-compact .places-year-panel { right: auto; left: 0; }
+.places-compact .places-sheet-heading h2 { font-size: 26px; }
+
+.places-compact .places-control{padding-inline:9px;white-space:normal;overflow-wrap:anywhere}
+.places-compact .places-year-title button,.places-compact .places-event-links button,.places-compact .places-inline-action{min-height:44px;min-width:44px}
+.places-compact .places-sheet-heading p,.places-compact .places-record-tile,.places-compact .places-event-body p{font-size:1rem}
+.places-compact .places-record-strip{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row;overflow:visible}
+.places-compact .places-record-tile>span:last-child{display:block;overflow:visible}
+.places-compact .places-detail-filter{flex-wrap:wrap;gap:0 20px}
+.places-compact .places-marker-count{color:var(--paper)}
+
+/* Where the map comes from, last in the list of places. */
+.places-credit { margin-top: 28px; color: var(--muted); font-size: 14px; }
+.places-credit summary { display: flex; align-items: center; gap: 8px; width: fit-content; min-height: 44px; color: var(--accent); font: inherit; cursor: pointer; list-style: none; }
+.places-credit summary::-webkit-details-marker { display: none; }
+.places-credit p { margin: 0 0 10px; line-height: 1.5; }
+/* Who lives here today, first in the panel, and the heading of what follows. */
+.places-living h3, .places-rest { margin: 14px 0 0; }
+.places-living .places-people { margin-top: 2px; }
+.places-living + .places-rest { margin-top: 22px; }
+/* The sign that these styles are in force; load.jsx looks for it. */
+:root{--has-places:1}

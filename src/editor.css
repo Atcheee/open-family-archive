@@ -1,0 +1,31 @@
+/* The editor. Inputs, choosers and colours come from styles.css. */
+.archive-editor { display: grid; gap: 24px; width: 100%; min-width: 0; }
+.archive-editor__header, .archive-editor__actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.archive-editor__header h2 { font-size: 28px; }
+.archive-editor__close { display: inline-flex; width: 44px; height: 44px; flex: none; align-items: center; justify-content: center; border-radius: 50%; color: var(--soft); }
+.archive-editor__close:hover { background: var(--tint); }
+.archive-editor__row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; align-items: start; }
+.archive-editor__field { display: grid; align-content: start; gap: 7px; min-width: 0; }
+.archive-editor__field > span, .archive-editor__group > legend { padding: 0; color: var(--muted); font-size: 14px; }
+.archive-editor__group > legend { margin-bottom: 7px; }
+.archive-editor__field input[readonly] { background: var(--tint); }
+.archive-editor__field textarea { min-height: 110px; font: 17px/1.6 var(--serif); resize: vertical; }
+.archive-editor__group { min-width: 0; margin: 0; padding: 0; border: 0; }
+.archive-editor__modes { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.archive-editor__choice { display: flex; min-height: 44px; align-items: center; gap: 10px; cursor: pointer; }
+.archive-editor__upload { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.archive-editor__upload img { width: 64px; height: 64px; border-radius: 6px; object-fit: cover; }
+.archive-editor__upload input { flex: 1 1 200px; min-width: 0; padding: 6px 0; border: 0; background: none; color: var(--muted); font-size: 14px; }
+.archive-editor__upload input::file-selector-button { height: 40px; margin-right: 12px; padding: 0 16px; border: 0; border-radius: 20px; background: var(--tint); color: var(--ink); font: inherit; cursor: pointer; }
+.archive-editor__text-button { min-height: 44px; color: var(--accent); }
+.archive-editor__hint, .archive-editor__error { margin: 0; overflow-wrap: anywhere; }
+.archive-editor__hint { color: var(--muted); font-size: 14px; }
+.archive-editor__error { color: var(--error); }
+/* Save is always within reach in a long form. */
+.archive-editor__actions { position: sticky; bottom: 0; justify-content: flex-end; margin-bottom: -20px; padding: 14px 0 20px; background: var(--paper); }
+.archive-editor__button { height: 46px; padding: 0 26px; border-radius: 23px; background: var(--tint); }
+.archive-editor__button--save { background: var(--accent); color: var(--paper); }
+.archive-editor__button:hover { opacity: .88; }
+@media (max-width: 480px) { .archive-editor__row { grid-template-columns: minmax(0, 1fr); } }
+/* The sign that these styles are in force; load.jsx looks for it. */
+:root{--has-editor:1}

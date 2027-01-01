@@ -1,0 +1,23 @@
+/* one control in two parts, with a thin line between them. */
+.my-place{display:flex;align-items:center;border-radius:22px}
+.my-place .to-root{padding-right:12px}.my-place .who-change{position:relative;min-width:44px;padding:0 14px 0 12px;color:var(--accent)}
+.my-place .to-oldest{position:relative;min-width:44px;padding:0 14px 0 12px;color:var(--accent)}.my-place :is(.who-change,.to-oldest):before{content:'';position:absolute;left:0;top:13px;bottom:13px;border-left:1px solid var(--border)}
+/* The sheet: one person on each row, the years at the edge. */
+.who-sheet h2:focus{outline:none}.who-sheet .done{min-width:44px;min-height:44px}
+.who-field{display:grid;gap:6px;margin:6px 0 10px}.who-field label{color:var(--muted);font:.94rem/1.4 var(--sans)}
+.who-field input{width:100%;min-height:48px;font:400 1.12rem/1.3 var(--serif)}
+.who-list{list-style:none;margin:0;padding:0}
+.who-row{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:8px 0;border-top:1px solid var(--line);color:var(--ink);font:420 1.12rem/1.3 var(--serif);text-align:left}
+.who-row span{flex:1;min-width:0;overflow-wrap:anywhere}.who-row em{font:.94rem/1.4 var(--sans);color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}.who-row svg{flex:none;width:18px;height:18px;color:var(--accent)}
+.who-row[aria-current] span{font-weight:600}.who-back{color:var(--accent)}.who-row:focus-visible{outline-offset:-2px}
+@media(hover:hover){.who-row:hover span{color:var(--accent)}}
+.other-lines{position:absolute;z-index:2;left:0;right:0;top:60px;display:grid;justify-items:center;gap:8px;padding:0 20px;text-align:center;pointer-events:none}
+.other-lines p{margin:0;color:var(--muted);font:.98rem/1.4 var(--sans)}.other-lines ul{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0;padding:0;list-style:none}.other-lines .button{pointer-events:auto;min-height:44px}
+@media screen and (max-width:780px),screen and (max-height:500px){
+ .my-place .to-root{padding:0 8px 0 4px}.my-place :is(.who-change,.to-oldest){padding:0 8px;min-width:44px}
+ /* Always as high as the screen allows, so the field stays at the top and the keyboard never lies over the names below it. */
+ .phone-sheet.who-sheet{height:calc(100dvh - 24px - env(safe-area-inset-top))}
+}
+@media print{.other-lines{display:none}}
+/* A small tablet: the row under the tree has no room for both, and 'Vem är du?' is in the menu as well. */
+@media (min-width:701px) and (max-width:1040px){.my-place:has(.to-oldest) .who-change{display:none}}

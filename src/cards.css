@@ -1,0 +1,150 @@
+/* The cards of the Antavla and the Stamtavla: a band in the colour of the side, a round portrait over its edge, the name, the years, the birthplace.
+   --side-a to --side-d are the bands of the four grandparents, --side-n the neutral one; the darker of each pair is the ground of the initials. */
+:root{--side-a:#d5e3d3;--deep-a:#c3d6c1;--side-b:#f0dfc0;--deep-b:#e6d0a8;--side-c:#d3dfec;--deep-c:#bfd0e2;--side-d:#efd8d3;--deep-d:#e4c4bd;--side-n:#e4dfd2;--deep-n:#d9d3c4;--vine:#7b8a7d;--ring:#8f7437;--ground:#ddd8ca;--lift:0 1px 2px #4a433114,0 5px 14px #4a433117;--card-line:#e6e1d4}
+@media screen and (prefers-color-scheme:dark){:root{--side-a:#46574a;--deep-a:#516556;--side-b:#5f5236;--deep-b:#6c5d3e;--side-c:#43525f;--deep-c:#4e5f6e;--side-d:#614844;--deep-d:#6e534e;--side-n:#4a473f;--deep-n:#565248;--vine:#8a9a8c;--ring:#d0ab68;--ground:#3d3b35;--lift:0 1px 2px #00000040,0 6px 16px #00000038;--card-line:#413e37}}
+.side-a{--side:var(--side-a);--deep:var(--deep-a)}.side-b{--side:var(--side-b);--deep:var(--deep-b)}.side-c{--side:var(--side-c);--deep:var(--deep-c)}.side-d{--side:var(--side-d);--deep:var(--deep-d)}.side-n{--side:var(--side-n);--deep:var(--deep-n)}
+.tree.dotted{--rule:var(--vine);--union:var(--vine)}
+.ground{position:absolute;inset:-26px;pointer-events:none;will-change:transform;background:radial-gradient(circle at 13px 13px,var(--ground) 1px,transparent 1.5px) 0 0/26px 26px}
+.lines .line-on{stroke-width:1.75}
+
+.pcard{position:absolute;left:0;top:0;display:block;padding:0;border:0;border-radius:13px;background:var(--paper);box-shadow:var(--lift),inset 0 0 0 1px var(--card-line);color:var(--ink);text-align:center;overflow:hidden}
+.pcard:hover{background:var(--raised)}
+.band{position:absolute;left:0;top:0;right:0;background:var(--side)}
+.pcard .portrait,.shared-card~* .portrait,.beside-face .portrait{border:0;background:var(--deep);color:var(--ink);box-shadow:0 0 0 3px var(--paper)}
+.pcard .portrait{font-size:21px}
+.pcard .words{position:absolute;display:flex;flex-direction:column;align-items:center;left:0;right:0;padding:0 8px}
+.pcard .words b{display:block;max-width:100%;font:480 15.5px/19px var(--serif);white-space:normal;overflow:hidden;overflow-wrap:break-word}
+.pcard .words small{display:flex;align-items:center;justify-content:center;gap:6px;margin:0;color:var(--muted);font-size:12px;line-height:17px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pcard .mark{width:10px;height:10px;flex-shrink:0}
+.born{display:block;max-width:100%;color:var(--accent);font:italic 420 13px/16px var(--serif);letter-spacing:.005em}
+/* Lying down: the phone. */
+.pcard.lying{text-align:left}.pcard.lying .band{right:auto;bottom:0}.lying .portrait{font-size:14px;box-shadow:0 0 0 2.5px var(--paper)}
+.pcard.lying .words{align-items:flex-start;right:6px;padding:0}.pcard.lying .words b{font-size:15px;white-space:pre-line}.pcard.lying .words small{line-height:16px;justify-content:flex-start}.lying .born{white-space:nowrap}
+/* Further out: a dot of the side's colour with the name, and then only the name. */
+.pcard.dot .band{background:var(--deep)}.pcard.dot .portrait{box-shadow:none}.pcard.dot .words{justify-content:center}.pcard.dot.up .words{justify-content:flex-start}.pcard.dot.up .words[style*=bottom]{justify-content:center}
+.pcard.dot .words small{font-size:16px;line-height:1.2}.pcard.dot b .mark{width:.5em;height:.5em;margin-right:.28em;vertical-align:.1em}
+/* How sure, the same everywhere (Status.jsx): a dashed edge for probable, a dotted one and slanted letters for an unchecked lead. */
+.pcard.probable{background:var(--faint);box-shadow:none;outline:1.5px dashed var(--grey);outline-offset:-1.5px}
+.pcard.lead{background:var(--page);box-shadow:none;outline:2px dotted var(--grey);outline-offset:-2px}.pcard.lead b{font-style:italic}.pcard.lead .born{color:var(--muted)}
+:is(.pcard.lead,.pcard.probable) .band{opacity:.62}
+.pcard.on{background:var(--chosen);box-shadow:inset 0 0 0 1.75px var(--accent)}
+.pcard:focus-visible{outline:2.5px solid var(--accent);outline-offset:2px;border-radius:13px}
+/* The other side of the family steps back. */
+.tree .node.pcard.dim{background:var(--page);box-shadow:inset 0 0 0 1px var(--card-line);color:var(--muted)}.pcard.dim{--side:var(--side-n);--deep:var(--deep-n)}.pcard.dim .band{opacity:.5}.pcard.dim .born{color:var(--muted)}
+.rings.dim .ring-sign{opacity:.45}
+
+.play-at{position:absolute;left:0;top:0;pointer-events:none}.play-at .book-play{pointer-events:auto}.play-at .book-play>span{box-shadow:0 0 0 2px var(--paper)}
+.play-at.small .book-play>span{scale:.8}.rings{position:absolute;left:0;top:0;z-index:1;display:grid;place-items:center;width:44px;height:44px;border-radius:50%}
+.ring-sign{width:26px;height:16px}.ring-sign circle{fill:none;stroke:var(--ring);stroke-width:1.7}.ring-sign rect{fill:var(--page)}.rings:hover circle{stroke-width:2.3}.rings:focus-visible{outline-offset:-8px;border-radius:50%}
+.count.under{width:90px;height:26px;padding:0;text-align:center;line-height:26px}
+.tree.dotted .count{width:92px;height:44px;padding-right:9px}.tree.dotted .count.under{height:26px;padding:0}.tree.dotted .count.under:after{content:'';position:absolute;inset:-4px 0 -14px}
+.more.big{font-size:18px}.more.above{height:32px;padding:0;justify-content:center}.more .figures{display:flex;flex-direction:column;align-items:flex-start;font-size:.88em;line-height:1.2}.more.above .figures{flex-direction:row;align-items:baseline;gap:8px;font-size:1.08em}.more .figures b{font-size:1.1em;font-weight:560}.more.big.above .figures{gap:5px;font-size:.86em}.more.above:after{content:'';position:absolute;inset:-12px 0 0}
+
+/* The Stamtavla. */
+.soul.pcard .portrait,.soul.pcard.main .portrait{border:0}.soul.pcard{pointer-events:auto}
+.soul.pcard .words{padding:0 4px}.soul.pcard .words b,.soul.pcard.main .words b{font-weight:440;font-size:14.5px;line-height:1.2;color:var(--ink)}.soul.pcard.main .words b{font-weight:540}.narrow .soul.pcard .words b{font-size:13.6px}
+.soul.pcard .words small{margin-top:1px;line-height:16px}.soul.pcard .kin,.shared-card~* .kin{color:var(--soft)}
+.soul.pcard.card.to-left .words{align-items:flex-end;text-align:right}.soul.pcard.card.to-right .words{align-items:flex-start;text-align:left}.soul.pcard.card .words{left:auto;right:auto}.soul.pcard.card.to-left small{justify-content:flex-end}
+.soul.pcard.card .band{top:0;bottom:0;left:auto;right:auto}.soul.pcard.card.to-left .born{text-align:right}
+.soul.pcard.lead .words b{color:var(--told-ink)}
+.joined .soul.one:not(.pcard) .portrait{border:0;background:var(--deep);color:var(--ink);box-shadow:0 0 0 2.5px var(--paper)}
+.shared-card{position:absolute;left:0;top:0;border-radius:13px;background:var(--paper);box-shadow:var(--lift),inset 0 0 0 1px var(--card-line);overflow:hidden;pointer-events:none}
+.shared-card .band{right:auto;width:50%}.shared-card .band+.band{left:50%}
+.soul .born{line-height:16px}.mini .portrait,.sib .portrait{border:0;background:var(--deep);color:var(--ink)}
+.sib.lead .portrait,.soul.mini.lead .portrait{background:var(--page)}
+.over .soul.pcard .words{padding:0;left:-4px!important;right:-4px!important}.over .soul.pcard .words b{max-width:none;white-space:nowrap;font-size:min(11.5px*var(--s),(var(--w) + 8px*var(--s))/var(--n));line-height:1.15;overflow:visible}.over .soul.pcard.card .words b{font-size:calc(11.5px*var(--s))}
+.over .pcard .portrait,.over .soul.one .portrait{scale:.62;box-shadow:none}.over .words{gap:calc(3px*var(--s))}.over .words .mark{width:calc(8px*var(--s));height:calc(8px*var(--s))}
+.over .soul.pcard{overflow:visible}.over .pcard .band{border-radius:13px 13px 0 0}.over .soul.pcard:not(.card) .words .mark{position:absolute;margin:0;left:calc(50% + var(--r)*.62 + 4px*var(--s));top:calc(-3px*var(--s) - var(--r) - 4px)}.over .soul.pcard.card .words{flex-direction:row}
+.tree.dotted .more.less span{background:var(--paper);box-shadow:0 0 0 1px var(--grey)}
+.follow{z-index:1}
+/* Between the lines to a husband and a wife. */
+.sibs.tight{padding:0 3px;font-size:12.5px;letter-spacing:-.01em}
+/* Shows or hides the other parents. The place to tap goes on under the card, so that it is 44 pixels high at the zoom the chart opens with. */
+.up-sign{height:auto;padding:0 6px}.up-sign.below:after{content:'';position:absolute;inset:0 0 -18px}.up-sign:before{content:'';position:absolute;left:12px;right:12px;top:4px;height:1px;background:var(--card-line)}
+.up-sign span{display:flex;align-items:center;gap:5px;padding-top:5px}.up-sign.open{color:var(--muted)}.up-sign:hover{text-decoration:none}.up-sign:hover span{text-decoration:underline;text-underline-offset:3px}.up-sign:focus-visible{outline:2.5px solid var(--accent);outline-offset:-3px;border-radius:12px}
+.ways{padding:4px 12px 0}.ways small{display:block;padding:6px 0}.ways .segments{gap:0 20px;padding:0!important}
+.dotted .kin-line{justify-content:center}.dotted .folk{text-align:center}.dotted .kin-more{margin:auto}
+
+/* The same person in several places: the sign ×2 on the corner of the card, the light on all the places, and the bar with the steps. A plain frame with a number, unlike the round marks of the status and the colours of the sides. */
+.times{position:absolute;left:0;top:0;z-index:2;width:0;height:0}
+.times span,.times-sample,.times-word{display:inline-grid;place-items:center;height:18px;padding:0 5px;border-radius:5px;background:var(--page);box-shadow:inset 0 0 0 1.25px var(--accent);color:var(--accent);font:560 12px/18px var(--sans);font-variant-numeric:tabular-nums;white-space:nowrap}
+.times span{position:absolute;left:-3px;top:-11px}.times.right span{left:auto;right:-3px}
+.times:after{content:'';position:absolute;left:-6px;top:-39px;width:56px;height:56px}.times.right:after{left:auto;right:-6px}
+.times.on span{background:var(--accent);color:var(--page)}.times:hover span{box-shadow:inset 0 0 0 2px var(--accent)}.times:focus-visible{outline:none}.times:focus-visible span{outline:2.5px solid var(--accent);outline-offset:2px}
+.lying~.times span{height:16px;line-height:16px;font-size:11.5px;top:-10px}.lying~.times:after{height:46px;top:-24px}
+.times-sample{flex:none}.times-word{height:16px;font-size:11.5px;line-height:16px;font-style:normal}
+.times-far{margin-left:.25em;color:var(--accent);font:560 .72em/1 var(--sans);vertical-align:.28em}
+.pcard.twin,.pcard.twin.lead,.pcard.twin.probable{box-shadow:0 0 0 2px var(--page),0 0 0 4.5px var(--accent)}.pcard.twin.here{box-shadow:0 0 0 2px var(--page),0 0 0 6.5px var(--accent)}
+.soul.one.twin:not(.pcard) .portrait{box-shadow:0 0 0 3.5px var(--accent)!important}.soul.one.twin.here:not(.pcard) .portrait{box-shadow:0 0 0 2px var(--paper),0 0 0 6.5px var(--accent)!important}
+.lines .line-lit{stroke:var(--accent);stroke-width:5;opacity:.42}.whole-lines.lit{stroke:var(--accent)}
+.twin-ring{fill:none;stroke:var(--accent);pointer-events:none}.fan .segment.twin>path:first-of-type{stroke:var(--accent)!important;stroke-width:3!important;stroke-dasharray:none!important}.fan .segment.twin.here>path:first-of-type{stroke-width:6!important}
+.place-bar{position:absolute;z-index:5;left:50%;bottom:76px;width:min(430px,calc(100% - 24px));transform:translateX(-50%);padding:10px 8px 6px 16px;border-radius:14px;background:var(--raised);box-shadow:var(--lift),inset 0 0 0 1px var(--card-line)}
+.place-who{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}.place-who p{min-width:0;margin:0;padding-top:4px}.place-who b{display:block;font:460 1.06rem/1.25 var(--serif)}.place-who small{display:block;margin-top:2px;color:var(--soft);font:.86rem/1.35 var(--sans)}.place-who .place-line{color:var(--muted)}.place-who .round{flex:none}
+.place-steps{display:flex;align-items:center;gap:6px;min-height:46px}.place-steps span{min-width:5.2em;color:var(--soft);font:.94rem/1.3 var(--sans);font-variant-numeric:tabular-nums;text-align:center}.place-steps .round{width:44px;height:44px}.place-steps .link{display:inline-flex;align-items:center;gap:6px;min-height:44px!important;margin-left:auto;padding:0 10px!important;font-weight:520;white-space:nowrap}
+.place-steps :focus-visible,.several :focus-visible,.place-bar .round:focus-visible{outline:2.5px solid var(--accent);outline-offset:-2px;border-radius:8px}
+.several{margin:10px 0 14px;padding:12px 0 6px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.several h3,.beside .several h3{display:flex;align-items:center;gap:9px;margin:0;color:var(--ink);font:500 1rem/1.35 var(--sans)}.several p{margin:6px 0 4px;color:var(--soft);font:400 1rem/1.5 var(--serif)}
+.several .how-sure{color:var(--ink)}.several .who,.several p .who{white-space:normal}.several li .mark,.place-line .mark,.kin-places .mark{flex:none;width:11px;height:11px;margin-right:6px}.several li span{flex:1}
+.union{margin-top:12px}.union-proof{display:block;margin:0 0 6px;color:var(--soft)}
+.several h3,.beside .several h3{align-items:baseline;font:440 1.16rem/1.3 var(--serif)}
+.shape{margin:14px 0 6px}.shape-two{position:relative;display:grid;grid-template-columns:1fr 1fr}.shape-one{display:grid;justify-items:center}.shape-two .shape-who{padding:4px 18px}.shape-one .shape-who{width:auto;max-width:70%}
+.shape-who,.pop.beside .shape-who{display:grid;place-items:center;width:100%;min-width:44px;min-height:44px;padding:4px 6px;color:var(--ink);font:420 1.04rem/1.25 var(--serif);text-align:center}.shape-who .who{white-space:normal}.shape-who:focus-visible{outline:2.5px solid var(--accent);outline-offset:-1px;border-radius:8px}
+.shape-join{position:absolute;left:50%;top:50%;width:16px;border-top:1.4px solid var(--accent);translate:-50% -50%}.shape-join.wed{width:26px;border:0;line-height:0}.shape-join .ring-sign{width:26px;height:16px}
+.shape .stroke{fill:none;stroke:var(--accent);vector-effect:non-scaling-stroke;stroke-width:1.4px}.shape .stroke.is-sure{stroke-width:3.4px}.shape .stroke.is-probable{stroke-width:1.8px;stroke-dasharray:6 4}.shape .stroke.is-lead{stroke:var(--grey);stroke-width:2.4px;stroke-linecap:round;stroke-dasharray:.1 5.5}
+.shape-fork{display:block;width:100%;height:24px;overflow:visible}.shape-branches{display:grid;grid-template-columns:1fr 1fr}.shape-branches>div{display:flex;flex-direction:column}
+.shape-stretch{position:relative;display:block;flex:1;min-height:38px}.shape-stretch.short{min-height:16px}.shape-stretch svg{position:absolute;left:calc(50% - 4px);top:0;width:8px;height:100%;overflow:visible}.shape-stretch small{position:absolute;left:calc(50% + 12px);top:50%;translate:0 -50%;padding:0!important;color:var(--muted);font:.9rem/1.2 var(--sans)}
+.shape-one.end{padding-top:4px;color:var(--muted);font:.94rem/1.3 var(--sans)}
+.all-lines>summary,.as-text>summary{display:flex;align-items:center;gap:8px;width:fit-content;min-height:44px;color:var(--accent);font:.98rem/1.4 var(--sans);cursor:pointer;list-style:none}.all-lines>summary::-webkit-details-marker,.as-text>summary::-webkit-details-marker{display:none}.all-lines>summary svg,.as-text>summary svg{width:14px;height:14px}details[open]>summary>svg{rotate:180deg}
+.lines-head{display:block;padding:0!important;color:var(--muted);font:.9rem/1.3 var(--sans);text-align:right}
+.several ul{margin:0;padding:0;list-style:none}.several li{border-top:1px solid var(--line)}.several li button,.pop.beside .several li button{display:grid;grid-template-columns:44px 1fr auto;align-items:start;gap:0 12px;width:100%;min-height:48px;padding:10px 0;color:var(--ink);font:420 1.04rem/1.3 var(--serif);text-align:left}.several li small{display:block;padding:0;color:var(--muted);font:.9rem/1.35 var(--sans)}.several li em{font:normal 1.04rem/1.3 var(--serif);font-variant-numeric:tabular-nums}.several li button[aria-current]{font-weight:600}
+.several .place-steps{margin-left:-12px}.place-line{display:flex!important;align-items:center;gap:10px}.place-line .sure-line,.kin-places .sure-line{flex:none;margin:0}
+.beside-who{flex:1;min-width:0}.pop.beside .beside-who .ask{margin-top:0}.beside-name small span+span,.milestone .apart span+span{margin-left:.9em}
+.kin-places{margin:0 10px 2px;border-top:1px solid var(--bar)}.kin-places .place-steps{justify-content:center;gap:0}.kin-places .place-steps{flex-wrap:wrap}.kin-places .place-steps>*{flex:none;max-width:100%}.kin-places .place-steps :is(.link,span){white-space:normal;overflow-wrap:normal}.kin-places .place-steps .link{margin-left:0;padding:0 6px!important}
+@media screen and (min-width:781px) and (min-height:501px){.place-bar{left:auto;right:var(--pad);transform:none;width:350px}}
+@media screen and (max-width:780px),screen and (max-height:500px){.place-bar{bottom:60px}}
+@media print{.place-bar{display:none}.times:after{display:none}}
+
+/* The Solfjäder keeps its own drawing: a thin edge in the colour of the side, on the same dotted ground. */
+.fan .segment path.edge,.whole path.edge{fill:var(--deep)!important;stroke:none!important}
+.fan .probable>path:not(.edge){stroke:var(--grey);stroke-dasharray:6 4}
+.fan .lead>path:not(.edge){stroke:var(--grey);stroke-width:2;stroke-dasharray:.1 4;stroke-linecap:round}
+.in-rings .whole-name:is(.probable,.lead)>path{stroke:var(--grey)}
+.in-rings .whole-name.lead>path{stroke-linecap:round}
+/* The panel of the Solfjäder, the panel of a wedding, and the legend. */
+.beside-face{position:relative;flex-shrink:0;width:56px;height:56px;margin:2px 16px 0 0}.beside-face .portrait{position:static;font-size:19px}.pop.beside .beside-head .beside-name{flex:1}.pop.beside .book-play{width:44px;height:44px}
+.wedding .beside-name b{display:flex;align-items:center;gap:10px}.wedding .ring-sign rect,.legend-card .ring-sign rect{fill:none}.wedding p{margin:10px 0 0}
+.legend-sides{margin:10px 0;padding-top:8px;border-top:1px solid var(--line)}.pop .legend-sides small{padding:2px 0 6px}.legend-sides p{display:flex;align-items:center;gap:10px}.swatch{flex-shrink:0;width:26px;height:16px;border-radius:5px;background:var(--side);box-shadow:inset 0 0 0 1px var(--grey)}
+@media print{.rings{print-color-adjust:exact;-webkit-print-color-adjust:exact}.pcard,.shared-card{print-color-adjust:exact;-webkit-print-color-adjust:exact;box-shadow:inset 0 0 0 1px var(--grey)}.play-at{display:none}}
+
+/* Somebody who stands in several places: what the number is, what is different here, and the way to the next place. */
+.times-key{display:flex;align-items:flex-start;gap:10px}.several h3{display:flex;align-items:center;gap:8px}.several-why{margin:4px 0 0}
+.kin-places{padding:4px 0}.kin-places .ask.twice{min-width:0;margin:0;color:var(--ink);font:.9rem/1.35 var(--sans);gap:7px;padding:0}.kin-here{margin:0!important;padding:0!important;font:460 1.06rem/1.35 var(--serif)!important;color:var(--ink)!important}
+.times-sample{font-style:normal}.kin-here small{justify-content:center;color:var(--soft)}.place-steps.two span{min-width:0}.several .place-steps.two{margin-left:0}.kin-places .place-steps{gap:0 8px}
+@media(prefers-reduced-motion:no-preference){.kin-here,.place-line{animation:here 1.6s ease-out}@keyframes here{0%,45%{background:color-mix(in srgb,var(--accent) 30%,transparent);border-radius:8px}}}
+
+/* The small panel (BesidePanel): the family in the order it happened. A year, a face on a thin line, a name. */
+.beside{width:374px;max-height:min(680px,calc(100% - 130px));padding:18px 20px 20px}
+.pop.beside .beside-face{width:64px;height:64px}.beside-face .portrait{font-size:22px}.beside-name b{font-size:1.36rem;line-height:1.2;text-wrap:balance}
+.pop.beside .beside-name small span+span{margin-left:0}.pop.beside .beside-face{margin-right:20px}.pop.beside .beside-name small{flex-wrap:wrap;gap:0 .9em;margin-top:4px;font-size:.88rem}.pop.beside .beside-who .ask{margin-top:-7px;margin-bottom:-5px;font-size:.88rem}
+.pop.beside .names{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.pop.beside .names .link{flex:1 1 auto;justify-content:center;min-height:44px;padding:0 14px;border-radius:22px;box-shadow:inset 0 0 0 1px var(--edge);color:var(--ink);font-size:.94rem;white-space:nowrap}
+.pop.beside .names .link:hover{background:var(--tint);text-decoration:none}.pop.beside .names .link.first{background:var(--accent);box-shadow:none;color:var(--paper)}.pop.beside .names .link.first:hover{opacity:.9}
+.pop.beside .beside-more{margin-top:20px;padding-top:0;border:0}
+.family-lines section>:is(h2,h3){display:flex;align-items:baseline;gap:7px;margin:22px 0 5px;color:var(--ink);font:440 1.06rem/1.3 var(--serif)}.family-lines section>:is(h2,h3) small{margin:0;font-size:.84rem;font-variant-numeric:tabular-nums}
+.family-lines .nobody{margin-top:20px}
+.family-lines .row>.bead{flex:none}.bead{position:relative;z-index:1;display:block;width:34px;height:34px}.bead .portrait{position:static;border:0;background:var(--deep);color:var(--ink);font-size:12px;box-shadow:0 0 0 3px var(--bed,var(--paper))}
+.bead .mark{position:absolute;right:-3px;bottom:-2px;width:12px;height:12px;border-radius:50%;background:var(--bed,var(--paper));box-shadow:0 0 0 2px var(--bed,var(--paper))}
+.lives{margin:0;padding:0;list-style:none}.lives li{position:relative}
+.life,.family-lines .row.life{display:grid;grid-template-columns:36px 34px minmax(0,1fr);align-items:center;gap:0 12px;width:100%;min-height:50px;padding:6px 0}
+/* The line runs from the first face to the last. */
+.lives li:before{content:'';position:absolute;left:64.5px;top:0;bottom:0;width:1px;background:var(--edge)}.lives li:first-child:before{top:50%}.lives li:last-child:before{bottom:50%}.lives li:only-child:before{display:none}
+.life-year{color:var(--muted);font:.84rem/1.3 var(--sans);font-variant-numeric:tabular-nums}.life-who{min-width:0}
+.family-lines .row{border-radius:10px;font:420 1.02rem/1.25 var(--serif)}.family-lines .row small{margin-top:1px;font-size:.84rem;line-height:1.35}
+.family-lines .row:hover{background:var(--tint)}.family-lines .row:hover :is(.bead .portrait,.bead .mark){box-shadow:0 0 0 2px var(--tint)}.family-lines .row:hover .bead .mark{background:var(--tint)}.family-lines .row:hover>span:first-of-type{color:var(--muted)}
+/* The mark on the face says how sure somebody is; here only the names that are not proved keep a line of their own. */
+.family-lines .row .who:is(.who-sure,.who-named,.who-family,.who-none),.beside-name .who:is(.who-sure,.who-named,.who-family,.who-none){text-decoration:none}
+/* The one the panel is about, in the row of brothers and sisters. */
+.life.self .life-year{color:var(--ink);font-weight:600}.life.self b{font:600 1.02rem/1.25 var(--serif)}.life.self .bead .portrait{box-shadow:0 0 0 2px var(--bed,var(--paper)),0 0 0 3.5px var(--accent)}.life.self .bead .mark{right:-5px;bottom:-4px}
+.family-lines .life-line{color:var(--accent);font-weight:520}
+.family-lines .peek{z-index:2;left:-6px;width:46px}.family-lines .lives .peek{left:42px;width:46px}.pop.beside .beside-head .book-play{translate:9px 7px}
+.folks>div{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.folks>div>:only-child{grid-column:1/-1}.family-lines .folks .row{align-items:center;gap:11px;min-height:50px;padding:6px 0}
+@media(max-width:760px){.beside{left:8px;right:8px;width:auto;max-height:min(520px,calc(100% - 110px));padding:16px 16px 18px}.family-lines .row{font-size:1.06rem}.family-lines .row small,.life-year{font-size:.9rem}.life,.family-lines .row.life{grid-template-columns:40px 34px minmax(0,1fr)}.lives li:before{left:68.5px}.family-lines .lives .peek{left:46px}}

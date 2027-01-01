@@ -1,0 +1,34 @@
+/* The sheet that tells what a picture shows (PictureSheet.jsx). The buttons on the pictures are in styles.css. */
+.pic-sheet{width:min(760px,94%)}
+.pic-sheet .pic-head{position:sticky;top:0;z-index:4;display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:10px 0;background:var(--paper)}
+.pic-head h2{font-size:24px}.pic-head small{margin-top:4px;color:var(--muted)}
+.pic-frame{position:relative;height:clamp(200px,46dvh,440px);border-radius:8px;overflow:hidden;background:var(--tint);display:flex}
+.pic-frame .zoom{position:absolute;right:6px;bottom:6px;display:flex;border-radius:22px;background:color-mix(in srgb,var(--paper) 88%,transparent)}
+/* A strip from a page needs less height. */
+.pic-frame:has(.wide-scan){height:clamp(150px,25dvh,240px)}
+/* One finger moves the page while the whole picture is seen, and the picture when it is enlarged. */
+.pic-frame .pannable:is([data-k="1"],:not([data-k])){touch-action:pan-y}
+.pic-steps{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:6px;color:var(--soft)}
+.pic-from{margin:14px 0 0;color:var(--soft);font:italic 400 17px/1.5 var(--serif)}
+.pic-sheet section{padding-top:22px}.pic-sheet h3{margin:0 0 6px;font:500 14px/1.4 var(--sans);color:var(--muted)}
+.pic-sheet section>p{max-width:64ch;margin:0 0 8px;font:400 18px/1.62 var(--serif);overflow-wrap:anywhere}
+.pic-sheet .old p{color:var(--soft);font-size:16px;hyphens:manual;-webkit-hyphens:manual}
+.pic-sheet .souls{max-width:none}.pic-sheet .souls small{display:block}.pic-sheet .souls button>span small{margin-top:2px}
+.pic-source p{color:var(--soft);font:15px/1.55 var(--sans)!important}.pic-source .link{margin-right:24px;min-height:44px}
+@media screen and (max-width:780px),screen and (max-height:500px){
+ .pic-sheet.phone-sheet{width:100%;max-width:620px;transition:transform 200ms ease}
+ .pic-sheet .modal-body{padding-top:0}
+ .pic-sheet .pic-head:before{content:'';position:absolute;top:7px;left:50%;width:38px;height:4px;margin-left:-19px;border-radius:2px;background:var(--edge)}
+ .phone-sheet.pic-sheet .pic-head{padding:22px 0 10px}.pic-head h2{font-size:1.45rem}.pic-head small{font-size:.9rem}
+ .pic-frame{margin-inline:-22px;border-radius:0;height:clamp(190px,40dvh,400px)}.pic-frame:has(.wide-scan){height:clamp(140px,21dvh,200px)}
+ .pic-sheet section>p{font-size:1.1rem}.pic-sheet .old p{font-size:1rem}.pic-sheet h3{font-size:.9rem}.pic-from{font-size:1.06rem}
+}
+/* Keep the same viewer and focused controls when filling the viewport. */
+dialog.pic-sheet.pic-full{position:fixed;inset:0;width:100%;height:100dvh;max-width:none;max-height:none;margin:0;border-radius:0;overflow:hidden;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);box-sizing:border-box}
+.pic-full .modal-body{height:100%;padding:0}
+.pic-full .modal-body>div{height:100%}
+.pic-full .modal-body>div>:not(.pic-frame){display:none}
+.pic-full .pic-frame,.pic-full .pic-frame:has(.wide-scan){height:100%;margin:0;border-radius:0}
+.pic-full .pic-frame .pannable{touch-action:none}
+/* The sign that these styles are in force; load.jsx looks for it. */
+:root{--has-pictures:1}

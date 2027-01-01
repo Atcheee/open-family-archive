@@ -1,0 +1,31 @@
+/* The small panel of a person (Beside.jsx) on a phone: a sheet from the lower edge, like the settings of the tree. 
+   It opens half way up, so that the tree and the one who was tapped can still be seen. The grip opens it all the way. */
+.beside-grip{display:none}
+.undated .life,.family-lines .undated .row.life{grid-template-columns:34px minmax(0,1fr)}.undated .life-year{display:none}.lives.undated li:before{left:17px}.family-lines .undated .peek{left:-6px}
+.person-drawer .family-lines .undated .row.life,.person-drawer .undated .life.self{grid-template-columns:38px minmax(0,1fr)}.person-drawer .lives.undated li:before{left:35px}.person-drawer .family-lines .undated .peek{left:10px}
+@media screen and (max-width:780px){
+ .canvas .pop.beside{left:0;right:0;bottom:0;z-index:6;width:auto;max-width:560px;max-height:min(52%,430px);margin:0 auto;padding:0 18px 22px;border-radius:20px 20px 0 0;box-shadow:0 -1px 0 var(--bar),0 -12px 34px var(--shade);transition:max-height 240ms ease,translate 240ms ease}
+ .canvas .pop.beside.tall{max-height:calc(100% - 10px)}
+ .canvas .pop.beside.fresh{animation:sheet-up 240ms ease-out}
+ .canvas .pop.beside.pulled{transition:none}
+ .beside-top{position:sticky;top:0;z-index:4;margin:0 -18px;padding:0 18px 10px;background:var(--paper);touch-action:none}
+ .canvas .pop.beside .beside-grip{position:relative;z-index:0;display:block;width:100%;height:44px;margin-bottom:-22px;border-radius:12px;background:none!important}
+ .beside-grip:before{content:'';position:absolute;left:50%;top:9px;width:40px;height:4px;margin-left:-20px;border-radius:2px;background:var(--edge)}
+ .canvas .pop.beside.wedding{padding-top:18px}
+ .beside-top .beside-head{position:relative;z-index:1;pointer-events:none}.beside-top .beside-head :is(button,.beside-face){pointer-events:auto}
+ .canvas .pop.beside .names .link{flex:1 1 0;min-width:0;padding:0 8px}
+ /* What can be pressed lies on the tint with an arrow, as on the page of a person. */
+ .canvas .pop.beside :is(.lives,.folks>div){--bed:var(--tint);overflow:hidden;border-radius:14px;background:var(--tint)}
+ .canvas .pop.beside .folks>div{grid-template-columns:1fr;gap:0}
+ .canvas .pop.beside .family-lines .row,.pop.beside .life.self{position:relative;width:100%;min-height:58px;padding:8px 38px 8px 14px;border-radius:0}
+ .canvas .pop.beside .family-lines .row:after{content:'';position:absolute;right:17px;top:50%;width:8px;height:8px;border:solid var(--muted);border-width:1.6px 1.6px 0 0;transform:translateY(-50%) rotate(45deg)}
+ .canvas .pop.beside .life.self{background:color-mix(in srgb,var(--accent) 13%,var(--tint));--bed:color-mix(in srgb,var(--accent) 13%,var(--tint))}
+ .canvas .pop.beside .family-lines .row:active{background:color-mix(in srgb,var(--ink) 7%,var(--tint))}
+ .canvas .pop.beside .lives li:before{left:82.5px}.pop.beside .lives.undated li:before{left:31px}
+ .canvas .pop.beside .family-lines .peek{left:8px}.pop.beside .family-lines .lives:not(.undated) .peek{left:60px}
+ .canvas .pop.beside .family-lines section>h3{margin:22px 0 8px;font:480 1.2rem/1.25 var(--serif)}.pop.beside .family-lines>section:first-child>h3{margin-top:12px}
+ .canvas .pop.beside .nobody{margin:16px 2px 0;font-size:.94rem}
+ .tree{transition:translate 240ms ease}
+}
+@keyframes sheet-up{from{translate:0 60%;opacity:.4}}
+@media(prefers-reduced-motion:reduce){.pop.beside,.pop.beside.fresh,.tree{animation:none;transition:none}}

@@ -1,0 +1,19 @@
+/* The first-visit guide (Guide.jsx): the page is shaded, the thing a step is about stays light, and the card stands still. */
+dialog.guide{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;overflow:hidden}
+dialog.guide::backdrop{background:none}.guide .modal-body{display:contents}
+.guide-spot{position:absolute;border-radius:12px;outline:2.5px solid var(--accent);box-shadow:0 0 0 200vmax var(--guide-shade);pointer-events:none;transition:inset 180ms ease}.guide-spot.none{inset:50% 50% auto auto;outline:none}
+:root{--guide-shade:#38362f8f}
+.guide-card{position:absolute;left:50%;top:50%;display:flex;flex-direction:column;box-sizing:border-box;width:min(470px,calc(100% - 24px));max-height:calc(100% - 180px);transform:translate(-50%,-50%);padding:12px 26px 24px;border-radius:20px;background:var(--paper);box-shadow:var(--veil)}
+.guide-card:focus{outline:none}
+.guide-top{display:flex;align-items:center;justify-content:space-between}.guide-top small{color:var(--muted);font:.98rem/1.4 var(--sans)}.guide-card .guide-close{min-width:48px;min-height:44px}
+.guide-words{display:grid;min-height:0;overflow:auto}.guide-words>div{grid-area:1/1}.guide-room{visibility:hidden}
+.guide-words :is(h2,b){display:block;margin:2px 0 8px;font:460 1.6rem/1.2 var(--serif)}.guide-words h2:focus{outline:none}.guide-words p{margin:0;color:var(--ink);font:400 1.14rem/1.5 var(--serif)}
+.guide-ways{display:grid;grid-template-columns:1fr 1fr;gap:12px;flex-shrink:0;margin-top:18px}.guide-ways .button{min-height:52px;margin:0;font-size:1.06rem;font-weight:520}.guide-back.none{visibility:hidden}
+/* On a phone it stands over the two rows at the bottom, where the thumb is, and covers neither them nor the row at the top. */
+@media(max-width:780px),(max-height:500px){.guide-card{top:auto;bottom:calc(var(--bottom) + 62px);max-height:calc(100% - var(--bottom) - 122px);transform:translateX(-50%);padding:6px 20px 18px}.guide-words p{font-size:1.1rem}}
+@media(max-height:500px){.guide-card{width:min(620px,calc(100% - 24px))}.guide-ways{margin-top:4px}.guide-ways .button{min-height:44px}}
+@media screen and (prefers-color-scheme:dark){:root{--guide-shade:#0000009c}}
+/* A phone on its side: the whole text must still be seen, so the card is wide and everything in it sits closer. */
+@media(max-height:500px){.guide-card{width:min(800px,calc(100% - 24px));max-height:calc(100% - var(--bottom) - 116px);padding:0 20px 6px}.guide-words :is(h2,b){margin:0 0 4px;font-size:1.3rem}.guide-words p{font-size:1rem;line-height:1.4}.guide-ways{margin-top:4px}.guide-ways .button{min-height:44px}}
+/* On a touch screen the look of a button under the mouse would stay after the tap. */
+@media(hover:none){.guide-ways .button:hover{opacity:1}}

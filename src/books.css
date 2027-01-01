@@ -1,0 +1,154 @@
+/* The booklets: shelf, covers and reader. The paper, ink and accent are those of styles.css; only the boards of the covers have colours of their own. */
+
+/* Covers. --c is the board, --s the cloth, --d the drawing. */
+.bk-cover{--c:#5f7263;--s:#48584c;--d:#f3f0e85c;position:relative;display:block;width:100%;aspect-ratio:200/284;container-type:inline-size;border-radius:1.2% 2.4% 2.4% 1.2%/1% 1.7% 1.7% 1%;overflow:hidden}
+.bk-slate{--c:#5f6d79;--s:#46525d}.bk-clay{--c:#87705f;--s:#66523f}.bk-ochre{--c:#8a7b52;--s:#665a39}.bk-plum{--c:#73636d;--s:#554852}.bk-lichen{--c:#7a8265;--s:#5a6148}.bk-ink{--c:#55534c;--s:#3b3a35}.bk-rust{--c:#875f51;--s:#66453a}
+.bk-cover svg{position:absolute;inset:0;width:100%;height:100%;vertical-align:0}
+.bk-cover .board{fill:var(--c)}.bk-cover .cloth{fill:var(--s)}.bk-cover .hinge{fill:none;stroke:#0000002e;stroke-width:1.2}
+.bk-cover pattern{fill:none;stroke:var(--d);stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}.bk-cover pattern .full{fill:var(--d);stroke:none}
+.bk-label{position:absolute;left:23%;right:11%;top:15%;min-height:27%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2cqw;padding:5cqw 3cqw;border-radius:1cqw;background:#fbf9f3;color:#38362f;text-align:center}
+.bk-label b{max-width:100%;font:430 9.6cqw/1.16 var(--serif);letter-spacing:-.01em;overflow-wrap:break-word;hyphens:manual;text-wrap:balance}
+.bk-label small{color:#686458;font:400 max(6.4cqw,12px)/1.3 var(--serif)}
+
+/* The shelf */
+.bk-shelf ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 40px;margin:0;padding:0;list-style:none}
+.bk-shelf li{margin:0!important}
+.bk-shelf li a{display:block;border-radius:4px;text-decoration:none!important;transition:translate var(--ease)}
+.bk-shelf .bk-cover{box-shadow:0 1px 2px #4a433226,0 10px 20px #4a43322e}
+@media(hover:hover){.bk-shelf a:hover{translate:0 -5px}}
+.bk-shelf>p{margin:56px 0 0;font:400 18px/1.6 var(--serif);max-width:60ch}
+
+/* The reader */
+.bk-reader{--table:#e0dbcd;--leaf:#fbf9f3;--turned:#4a433233;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border-radius:0;overflow:hidden;background:var(--table);color:var(--ink)}
+.bk-reader[open]{display:flex;flex-direction:column}
+.bk-top{flex:none;display:flex;align-items:center;justify-content:space-between;gap:8px;height:52px;padding:4px 12px;z-index:5}
+.bk-running{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--soft);font:400 15px var(--serif)}
+.bk-reader .round{color:var(--soft)}.bk-reader .round:hover:not(:disabled,[aria-disabled=true]){background:#7773662b}.bk-reader .round:is(:disabled,[aria-disabled=true]){opacity:.28;cursor:default}
+.bk-stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;touch-action:pinch-zoom;user-select:none;-webkit-user-select:none}
+.bk-wide .bk-stage{user-select:text;-webkit-user-select:text}
+.bk-book{position:relative;flex:none}
+.bk-wide .bk-book{perspective:4200px;transition:translate 620ms cubic-bezier(.45,.05,.3,1)}.bk-wide .closed .bk-book{translate:-25%}
+.bk-wide .quick .bk-book{transition-duration:320ms}
+
+.bk-page{position:absolute;top:0;background:var(--leaf);overflow:hidden}
+.bk-page.is-cover{background:none;cursor:pointer}.bk-page.is-cover .bk-cover{height:100%;aspect-ratio:auto}
+.bk-page.away{visibility:hidden}
+.bk-wide .bk-page{border-radius:3px 5px 5px 3px;box-shadow:0 10px 26px #4a433229;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.bk-wide .left{border-radius:5px 3px 3px 5px}
+/* The fold in the middle */
+.bk-fold{position:absolute;top:0;bottom:0;width:13%;pointer-events:none}
+.left .bk-fold{right:0;background:linear-gradient(270deg,#4a433238,#4a433212 34%,#4a433200)}
+.right .bk-fold{left:0;background:linear-gradient(90deg,#4a433238,#4a433212 34%,#4a433200)}
+
+/* Turning a leaf. The front and the back are two pages that turn about the same fold. */
+.bk-wide .flip{z-index:4;animation:620ms cubic-bezier(.45,.05,.3,1) both}.bk-wide .quick .flip{animation-duration:320ms}
+.bk-wide .front{transform-origin:0 50%}.bk-wide .back{transform-origin:100% 50%}
+.front.ahead{animation-name:bk-front}.back.ahead{animation-name:bk-back}.front.home{animation-name:bk-front-home}.back.home{animation-name:bk-back-home}
+@keyframes bk-front{from{transform:rotateY(0)}to{transform:rotateY(-180deg)}}@keyframes bk-front-home{from{transform:rotateY(-180deg)}to{transform:rotateY(0)}}
+@keyframes bk-back{from{transform:rotateY(180deg)}to{transform:rotateY(0)}}@keyframes bk-back-home{from{transform:rotateY(0)}to{transform:rotateY(180deg)}}
+.bk-wide :is(.flip,.under-left,.under-right):after{content:'';position:absolute;inset:0;pointer-events:none;background:#4a4332;opacity:0;animation:bk-shade 620ms ease-in-out}
+.bk-wide .quick :is(.flip,.under-left,.under-right):after{animation-duration:320ms}
+@keyframes bk-shade{50%{opacity:.13}}
+
+/* One page at a time: it slides off to the left, and the next one lies under it. */
+.bk-single .bk-page{transition:transform 300ms cubic-bezier(.3,.1,.25,1);box-shadow:3px 0 22px var(--turned)}
+.bk-single .gone{transform:translateX(calc(-50vw - 50% - 24px))}.bk-single .quick .bk-page{transition-duration:180ms}
+.bk-single .next{box-shadow:none}
+.bk-single .enter{animation:bk-enter 300ms cubic-bezier(.3,.1,.25,1)}@keyframes bk-enter{from{transform:translateX(calc(-50vw - 50% - 24px))}}
+.bk-single .is-cover{box-shadow:none}.bk-single .is-cover .bk-cover{position:absolute;inset:0;margin:auto;width:min(78%,calc((100cqh - 40px)*.704));height:auto;aspect-ratio:200/284;box-shadow:0 12px 34px #4a433240}
+.bk-single .is-cover{background:var(--table)!important;container-type:size}
+
+/* Words and pictures on a page. The rows of text have one height, so that a page can end between any two of them. */
+.bk-body,.bk-measure{position:relative;font:400 var(--bk-text,17px)/var(--bk-row,27px) var(--serif);hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:10 4 4;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:4;overflow-wrap:break-word}
+.bk-measure{position:absolute;left:0;top:0;visibility:hidden;pointer-events:none}
+.bk-measure>*,.bk-measure>div>*,.bk-body>*{margin:0}
+.bk-body p{white-space:normal}.bk-measure p{white-space:normal}
+.bk-text.indent{text-indent:1.3em}
+.bk-note{color:var(--soft);font-style:italic}
+.bk-quote{padding-left:1.1em;color:var(--soft)}
+.bk-h{color:var(--accent);font-size:1.6em;line-height:1.18;font-weight:430;hyphens:manual;text-wrap:balance}
+.bk-h3{margin:0;font-size:1.12em;line-height:1.3;font-weight:560;hyphens:manual}
+.bk-meta,.bk-under{color:var(--muted);font:400 .88em/1.5 var(--serif)}
+.bk-name{font-size:1.74em;line-height:1.16;hyphens:manual;text-wrap:balance}
+.center .bk-body{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding-bottom:12%}.center .bk-under{font-size:1em}
+.bk-under .mark,.bk-text .mark,.bk-meta .mark{margin-right:8px}
+.bk-reader :is(.bk-text,.bk-row) a{color:var(--ink);padding:12.5px 0}.bk-reader :is(.bk-text,.bk-row) a:not(.who){text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em}
+.bk-reader .bk-note .who:not(.who-lead){font-style:normal}.bk-reader :is(figcaption,.bk-faces) .who{color:inherit;text-decoration:none}
+.bk-toc .mark{margin-right:9px}.bk-text .who .mark{margin:0 .2em 0 .14em}.bk-row .who .mark{margin:0 .4em 0 0}
+.bk-body a,.bk-measure a{hyphens:manual;-webkit-hyphens:manual}
+.bk-reader .bk-note a,.bk-reader .bk-quote a{color:var(--soft)}
+@media(hover:hover){.bk-reader :is(.bk-text,.bk-row) a:hover{color:var(--accent)}}
+.bk-fig{position:relative;text-align:center}.bk-play-place{position:absolute}.bk-fig>button{display:block;width:100%;text-align:center}
+.bk-image{display:block;margin:0 auto;border-radius:3px;background:var(--tint);object-fit:contain}.face-fig .bk-image{border-radius:4px}
+.bk-image.paper{display:grid;overflow:hidden;font-size:14px}
+.bk-fig figcaption{max-width:34em;margin:0 auto;padding-top:8px;color:var(--muted);font:italic 400 .88em/1.4 var(--serif);text-wrap:balance}
+.bk-faces{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.bk-faces>div{position:relative}.bk-faces .book-play{right:auto;bottom:auto;left:calc(50% + min(50%,48px) - 34px);top:calc(min(100%,96px) - 34px)}
+.bk-faces button[data-p]{display:block;width:100%;hyphens:manual;-webkit-hyphens:manual;text-align:center;font:italic 400 .88em/1.35 var(--serif);color:var(--muted)}
+.bk-faces :is(img,.bk-image){display:block;width:min(100%,96px);aspect-ratio:1;margin:0 auto 6px;border-radius:50%;object-fit:cover}
+.bk-row{position:relative;display:flex;align-items:baseline;gap:10px;min-height:44px;padding:7px 0;line-height:1.4}
+.bk-row>span{min-width:0}.bk-row small{margin-top:1px;font:400 .88em/1.4 var(--serif)}.bk-row em{color:var(--soft)}.bk-row .mark{translate:0 -1px}
+.bk-row.one a{padding:0}.bk-row.one a:after{content:'';position:absolute;inset:0}
+.bk-toc{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:44px;padding:5px 0;line-height:1.3}
+.bk-toc:hover span:first-child{color:var(--accent)}.bk-page-no{color:var(--muted);font-variant-numeric:tabular-nums}
+.bk-today b{display:block;font:430 1.22em/1.3 var(--serif)}.bk-today small{font:400 .88em/1.5 var(--serif)}.bk-today .mark{margin-right:7px}
+.bk-no{position:absolute;bottom:3.2%;right:12%;color:var(--muted);font:400 14px/1.4 var(--serif)}
+.bk-wide .left .bk-no{right:auto;left:12%}
+.bk-single .bk-no{bottom:8px;right:0;left:0;text-align:center}
+
+/* Arrows and the line that shows where in the booklet the page is */
+.bk-foot{flex:none;display:flex;align-items:center;justify-content:center;height:56px;padding:0 12px;z-index:5}
+.bk-wide .bk-foot{height:84px}
+.bk-line{flex:1;max-width:520px;height:44px;padding:0 10px;display:flex;align-items:center;cursor:pointer;border-radius:8px;touch-action:none;-webkit-tap-highlight-color:transparent}
+.bk-track{position:relative;flex:1;height:1px;background:var(--grey)}
+.bk-track i{position:absolute;top:-4px;width:1px;height:9px;background:var(--grey)}.bk-track i.now{background:var(--accent)}
+/* A chapter that rests on a probable link: a hollow tick. */
+.bk-track i.weak{top:-3.5px;width:8px;height:8px;margin-left:-4px;border:1.3px solid var(--grey);border-radius:50%;background:var(--table)}.bk-track i.weak.now{border-color:var(--accent)}
+.bk-track b{position:absolute;top:-9px;width:3px;height:19px;margin-left:-1px;border-radius:2px;background:var(--accent);transition:left 300ms ease}
+.bk-track em{position:absolute;bottom:14px;translate:-50%;max-width:340px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--soft);font:400 14px/1.4 var(--serif)}.bk-track em.start{translate:-12px}.bk-track em.end{translate:calc(-100% + 12px)}
+.bk-wide :is(.bk-back,.bk-next){position:absolute;top:calc(50% - 38px);width:56px;height:56px}.bk-wide .bk-back{left:18px}.bk-wide .bk-next{right:18px}.bk-wide :is(.bk-back,.bk-next) svg{width:26px;height:26px}
+.bk-reader .round:focus-visible{outline-offset:-4px;border-radius:50%}
+.bk-missing{margin:auto;padding:24px;text-align:center;font:400 18px/1.6 var(--serif)}.bk-missing .button{margin-top:20px}
+.bk-reader>.drawer{z-index:9}
+
+@media screen and (prefers-color-scheme:dark){
+ .bk-cover{--c:#46544a;--s:#333e36;--d:#e8e3d838}.bk-slate{--c:#46515b;--s:#333c44}.bk-clay{--c:#62503f;--s:#483a2d}.bk-ochre{--c:#625737;--s:#484027}.bk-plum{--c:#544751;--s:#3e343c}.bk-lichen{--c:#565d45;--s:#404632}.bk-ink{--c:#4b4943;--s:#363530}.bk-rust{--c:#64453a;--s:#4b322a}
+ .bk-label{background:#d9d3c4;color:#2b2a25}.bk-label small{color:#4f4b41}
+ .bk-reader{--table:#1c1b18;--leaf:#33312c;--turned:#00000080}
+ .bk-wide .bk-page{box-shadow:0 10px 26px #00000059}
+ .left .bk-fold{background:linear-gradient(270deg,#00000066,#0000001f 34%,#0000)}
+ .right .bk-fold{background:linear-gradient(90deg,#00000066,#0000001f 34%,#0000)}
+ .bk-wide :is(.flip,.under-left,.under-right):after{background:#000}@keyframes bk-shade{50%{opacity:.3}}
+ .bk-shelf .bk-cover{box-shadow:0 10px 20px #00000052}
+}
+@media(max-width:780px){
+ .bk-shelf ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 18px}.bk-shelf>p{margin-top:36px;font-size:17px}
+}
+@media(min-width:781px) and (max-width:1000px){.bk-shelf ul{gap:34px 26px}}
+@media(max-height:499px){.bk-foot{height:44px}.bk-top{height:44px;padding-block:0}}
+@media(prefers-reduced-motion:reduce){.bk-shelf li a:hover{translate:none}}
+@supports(padding:env(safe-area-inset-top)){.bk-reader{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}}
+
+/* A picture opens a sheet that tells what it shows. The mark hangs a little over the lower edge, so that it covers less of a narrow strip. */
+.bk-shot{position:relative;display:block;margin:0 auto;max-width:100%}.bk-shot .read-mark{right:5px;bottom:-9px}.bk-shot .glass{right:6px;bottom:6px;width:26px;height:26px}.bk-shot .glass svg{width:16px;height:16px}
+.bk-fig:not(.face-fig) figcaption{padding-top:13px}.face-fig .bk-shot .glass{right:auto;left:6px}
+.bk-faces button[data-face]{display:block;width:100%}.bk-faces button[data-p]{display:grid;place-items:center;min-height:44px}
+/* The sign that these styles are in force; load.jsx looks for it. */
+:root{--has-books:1}
+
+/* The lines (storyline.js): what the booklet covers, and the way from one chapter to the next. */
+.bk-rivers{overflow:hidden}.bk-rivers .rivers{height:100%;max-width:none}.bk-rivers .rivers svg{height:100%}.bk-rivers .rivers circle.faint{fill:var(--leaf)}.bk-bridge{padding-left:14px;border-left:3px solid var(--accent);color:var(--soft)}
+
+.book-evidence { margin: 18px 0; line-height: 1.55 }
+.book-evidence p { margin: 8px 0 12px }
+.book-evidence .link { display: block; min-height: 44px; text-align: left; text-decoration: underline; text-underline-offset: 3px }
+.bk-meta .ask:not(.bare) { text-decoration: underline dotted; text-underline-offset: 4px }
+.bk-text .ask.bk-likelihood { display:inline; min-height:0; padding:0; margin:0; color:inherit; font:inherit; text-decoration:underline dotted; text-underline-offset:3px }
+.bk-likelihood .mark { display:none }
+.bk-likelihood::after { content:''; position:absolute; inset:50% 0 auto; height:44px; transform:translateY(-50%) }
+
+.bk-continuation{position:absolute;color:var(--accent);font:500 13px/16px var(--serif);pointer-events:none}
+.bk-resume{font-style:italic}
+.bk-continues{bottom:10px}
+.bk-continues span{font-size:16px;vertical-align:-1px}
+.bk-wide .bk-continues{bottom:calc(3.2% + 2px)}
+.bk-wide .right .bk-continues{left:12%;right:auto!important}
