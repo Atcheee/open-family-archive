@@ -75,7 +75,19 @@ An AI assistant can sound equally sure about a fact and a guess. That is the pro
 - **People who may be alive are hidden.** What an assistant reads is sent to the company behind it, and the living have not agreed to that.
 - **It runs on your own computer,** with no account and no service of mine in between.
 
-In a first small test with the invented family, Claude said "probably" about an uncertain mother and would not name living people. It also noticed that a wedding page from 1896 was listed among the sources of a man who died in 1847. That was a mistake in my server, not in the tree: the page only belonged to a story that mentioned him. It is fixed, and a test now looks for it.
+In a first small test with the invented family, Claude would not name living people. It also noticed that a wedding page from 1896 was listed among the sources of a man who died in 1847. That was a mistake in my server, not in the tree: the page only belonged to a story that mentioned him. It is fixed, and a test now looks for it.
+
+### Does it make a difference?
+
+I wanted to know, and not just believe it. So Claude got 30 questions about a second invented family, in three versions: a plain tree, the same tree with its sources, and the same again with the levels. Each question was asked in two ways, with and without the request to say how sure it is, and twice each. That made 360 answers.
+
+<!-- shares of 36: Plain tree 34, With sources 18, With levels 0 -->
+
+Asked the way people normally ask, Claude stated 34 of 36 uncertain links as facts with the plain tree, 18 with the sources and none with the levels. It did not become too careful either: with the levels, it doubted 1 of 32 answers about links that are proved.
+
+**The reason was more interesting than the number.** With the sources, all 18 of those answers came when Claude had not opened a page. When it had opened one, it was careful every time. The level comes together with the answer, so there is nothing to forget to look up. Evidence has to arrive with the answer, not just be available.
+
+If you ask Claude to say how sure it is, the sources alone do just as well. And this is one model and one invented family, so it is a sign and not a proof. A second model judged the answers. I judged 30 of them myself, without seeing which version they came from, and we agreed on 28. [All the answers and the method](https://github.com/Atcheee/open-family-archive/blob/main/eval/RESULTS.md) are open.
 
 ## How it is built
 

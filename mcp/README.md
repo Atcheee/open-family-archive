@@ -50,6 +50,10 @@ The file is never changed. What you approve is kept in a new file beside it, whi
 
 **It runs on your computer.** There is no service to trust, no account and no cost. It opens no port and contacts nobody. The assistant you use still sees what it reads, which is why the first choice matters.
 
+## Does it make a difference?
+
+Yes, in a small measurement. Asked as people normally ask, Claude stated 34 of 36 uncertain links as facts with a plain tree, 18 with the sources as well, and none with this server. See [eval/RESULTS.md](../eval/RESULTS.md) for the method and the limits.
+
 ## How it is built
 
 `tree.js` reads the tree and decides what may leave it. `server.js` describes the tools and asks for approval. The rules are imported from `src/steps.js`, so the site and the server cannot disagree. `tests/mcp.test.mjs` asks every tool about every person and looks for the living in all that comes out, and tries to write without a yes in every way a client can answer.

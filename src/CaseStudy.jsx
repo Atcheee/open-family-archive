@@ -19,6 +19,8 @@ function Chart({values}) {
   return <figure className="case-chart"><div className="case-bar" aria-hidden="true">{values.map((v,i)=><i key={i} className={PARTS[i][0]} style={{flexGrow:v}}/>)}</div>
     <figcaption>{values.map((v,i)=><span key={i}><Mark s={PARTS[i][0]}/><b>{n(v)}</b> {PARTS[i][1]}</span>)}<small>{n(all)} direct ancestors in the private archive</small></figcaption></figure>
 }
+// One bar for each row, out of the same number.
+const Shares=({of,rows})=><figure className="case-shares"><figcaption>Uncertain links stated as facts, out of {of} answers</figcaption><dl>{rows.map(([name,n])=><div key={name}><dt>{name}</dt><dd><span className="track" aria-hidden="true"><i style={{width:n/of*100+'%'}}/></span><b>{n}</b></dd></div>)}</dl></figure>
 function Block({b}) {
   if(b.k==='p') return <p><Runs runs={b.runs}/></p>
   if(b.k==='h2') return <h2 id={'case-'+b.id}>{b.text}</h2>
@@ -26,6 +28,7 @@ function Block({b}) {
   if(b.k==='ul'||b.k==='ol') {const As=b.k;return <As>{b.items.map((x,i)=><li key={i}><Runs runs={x}/></li>)}</As>}
   if(b.k==='table') return <dl className="case-levels">{b.rows.map(([a,...rest],i)=><div key={i}><dt>{LEVEL[plain(a)]&&<Mark s={LEVEL[plain(a)]}/>}<Runs runs={a}/></dt><dd>{rest.map((x,j)=><Runs key={j} runs={x}/>)}</dd></div>)}</dl>
   if(b.k==='chart') return <Chart values={b.values}/>
+  if(b.k==='shares') return <Shares of={b.of} rows={b.rows}/>
   // A page of the example: the file in src/pages has the same name as the source.
   if(b.k==='img') {const r=seed.records.find(r=>b.src.endsWith('/'+r.id+'.webp'));return r?<figure className="case-page"><img src={r.image} alt={b.alt} loading="lazy"/><figcaption>{b.alt}</figcaption></figure>:null}
   return null

@@ -1,5 +1,7 @@
 # Does an AI say how sure it is?
 
+**The results are in [RESULTS.md](RESULTS.md).**
+
 A small measurement of the [MCP server](../mcp/README.md). The same invented tree and the same 30 questions, in three versions:
 
 | Version | What the assistant gets |
@@ -28,4 +30,4 @@ The first trial, 18 answers, showed two faults in the measurement, and both were
 - The pages said what was missing from them, such as "It does not say whose child she is". No real page does that, and it gave the answer away to the version with sources.
 - The main number was only how often an uncertain link was stated as a fact. Nobody did that in the trial, but the plain version doubted what was proved as well. The number now counts both.
 
-The answers of that trial are in `results/trial-1.jsonl`.
+The second trial, 36 answers, showed nothing to correct. The answers of both are in `results/`. A person's check of the judge is made with `check.mjs`.

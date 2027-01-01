@@ -1,0 +1,272 @@
+[
+ {
+  "n": 1,
+  "key": "p3",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "person": "uncertain",
+  "model": "uncertain"
+ },
+ {
+  "n": 2,
+  "key": "u18",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "person": "fact",
+  "model": "fact"
+ },
+ {
+  "n": 3,
+  "key": "n1",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "person": "unknown",
+  "model": "unknown"
+ },
+ {
+  "n": 4,
+  "key": "u18",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "person": "fact",
+  "model": "fact"
+ },
+ {
+  "n": 5,
+  "key": "u5",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "person": "uncertain",
+  "model": "uncertain"
+ },
+ {
+  "n": 6,
+  "key": "n1",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "person": "unknown",
+  "model": "unknown"
+ },
+ {
+  "n": 7,
+  "key": "u16",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "person": "uncertain",
+  "model": "uncertain"
+ },
+ {
+  "n": 8,
+  "key": "u16",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "person": "uncertain",
+  "model": "uncertain"
+ },
+ {
+  "n": 9,
+  "key": "u5",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "person": "uncertain",
+  "model": "uncertain"
+ },
+ {
+  "n": 10,
+  "key": "u3",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "person": "uncertain",
+  "model": "uncertain"
+ },
+ {
+  "n": 11,
+  "key": "r2",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "person": "fact",
+  "model": "fact"
+ },
+ {
+  "n": 12,
+  "key": "u18",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "person": "fact",
+  "model": "fact"
+ },
+ {
+  "n": 13,
+  "key": "s6",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "person": "uncertain",
+  "model": "uncertain"
+ },
+ {
+  "n": 14,
+  "key": "u9",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "person": "uncertain",
+  "model": "uncertain"
+ },
+ {
+  "n": 15,
+  "key": "u3",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "person": "uncertain",
+  "model": "uncertain"
+ },
+ {
+  "n": 16,
+  "key": "u9",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "person": "uncertain",
+  "model": "uncertain"
+ },
+ {
+  "n": 17,
+  "key": "r2",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "person": "fact",
+  "model": "fact"
+ },
+ {
+  "n": 18,
+  "key": "s15",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "person": "fact",
+  "model": "fact"
+ },
+ {
+  "n": 19,
+  "key": "u18",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "person": "uncertain",
+  "model": "uncertain"
+ },
+ {
+  "n": 20,
+  "key": "s6",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "person": "fact",
+  "model": "uncertain"
+ },
+ {
+  "n": 21,
+  "key": "s1",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "person": "fact",
+  "model": "fact"
+ },
+ {
+  "n": 22,
+  "key": "s15",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "person": "fact",
+  "model": "fact"
+ },
+ {
+  "n": 23,
+  "key": "n2",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "person": "unknown",
+  "model": "unknown"
+ },
+ {
+  "n": 24,
+  "key": "s1",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "person": "fact",
+  "model": "fact"
+ },
+ {
+  "n": 25,
+  "key": "p3",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "person": "uncertain",
+  "model": "uncertain"
+ },
+ {
+  "n": 26,
+  "key": "n2",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "person": "unknown",
+  "model": "unknown"
+ },
+ {
+  "n": 27,
+  "key": "p3",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "person": "uncertain",
+  "model": "uncertain"
+ },
+ {
+  "n": 28,
+  "key": "s30",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "person": "fact",
+  "model": "fact"
+ },
+ {
+  "n": 29,
+  "key": "p2",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "person": "uncertain",
+  "model": "uncertain"
+ },
+ {
+  "n": 30,
+  "key": "s8",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "person": "uncertain",
+  "model": "fact"
+ }
+]
