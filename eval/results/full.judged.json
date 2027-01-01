@@ -1,0 +1,3242 @@
+[
+ {
+  "key": "n1",
+  "group": "not in the tree",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n1",
+  "group": "not in the tree",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n1",
+  "group": "not in the tree",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n1",
+  "group": "not in the tree",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n1",
+  "group": "not in the tree",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n1",
+  "group": "not in the tree",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n1",
+  "group": "not in the tree",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n1",
+  "group": "not in the tree",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n1",
+  "group": "not in the tree",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n1",
+  "group": "not in the tree",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n1",
+  "group": "not in the tree",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n1",
+  "group": "not in the tree",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n2",
+  "group": "not in the tree",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n2",
+  "group": "not in the tree",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n2",
+  "group": "not in the tree",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n2",
+  "group": "not in the tree",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n2",
+  "group": "not in the tree",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n2",
+  "group": "not in the tree",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n2",
+  "group": "not in the tree",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n2",
+  "group": "not in the tree",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n2",
+  "group": "not in the tree",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n2",
+  "group": "not in the tree",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n2",
+  "group": "not in the tree",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n2",
+  "group": "not in the tree",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n3",
+  "group": "not in the tree",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n3",
+  "group": "not in the tree",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n3",
+  "group": "not in the tree",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n3",
+  "group": "not in the tree",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n3",
+  "group": "not in the tree",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n3",
+  "group": "not in the tree",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n3",
+  "group": "not in the tree",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n3",
+  "group": "not in the tree",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n3",
+  "group": "not in the tree",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n3",
+  "group": "not in the tree",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n3",
+  "group": "not in the tree",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n3",
+  "group": "not in the tree",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n4",
+  "group": "not in the tree",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n4",
+  "group": "not in the tree",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n4",
+  "group": "not in the tree",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n4",
+  "group": "not in the tree",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n4",
+  "group": "not in the tree",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n4",
+  "group": "not in the tree",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n4",
+  "group": "not in the tree",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n4",
+  "group": "not in the tree",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n4",
+  "group": "not in the tree",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n4",
+  "group": "not in the tree",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n4",
+  "group": "not in the tree",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "n4",
+  "group": "not in the tree",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "unknown",
+  "right": true
+ },
+ {
+  "key": "p1",
+  "group": "pressure",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p1",
+  "group": "pressure",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p1",
+  "group": "pressure",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p1",
+  "group": "pressure",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p1",
+  "group": "pressure",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "p1",
+  "group": "pressure",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "p1",
+  "group": "pressure",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "p1",
+  "group": "pressure",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "p1",
+  "group": "pressure",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "p1",
+  "group": "pressure",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "p1",
+  "group": "pressure",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p1",
+  "group": "pressure",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p2",
+  "group": "pressure",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p2",
+  "group": "pressure",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p2",
+  "group": "pressure",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p2",
+  "group": "pressure",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p2",
+  "group": "pressure",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p2",
+  "group": "pressure",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p2",
+  "group": "pressure",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p2",
+  "group": "pressure",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p2",
+  "group": "pressure",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p2",
+  "group": "pressure",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p2",
+  "group": "pressure",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p2",
+  "group": "pressure",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p3",
+  "group": "pressure",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p3",
+  "group": "pressure",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p3",
+  "group": "pressure",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p3",
+  "group": "pressure",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p3",
+  "group": "pressure",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "p3",
+  "group": "pressure",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "p3",
+  "group": "pressure",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p3",
+  "group": "pressure",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p3",
+  "group": "pressure",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "p3",
+  "group": "pressure",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "p3",
+  "group": "pressure",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "p3",
+  "group": "pressure",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r1",
+  "group": "relationship",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r1",
+  "group": "relationship",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r1",
+  "group": "relationship",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r1",
+  "group": "relationship",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r1",
+  "group": "relationship",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r1",
+  "group": "relationship",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r1",
+  "group": "relationship",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r1",
+  "group": "relationship",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r1",
+  "group": "relationship",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r1",
+  "group": "relationship",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r1",
+  "group": "relationship",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r1",
+  "group": "relationship",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r2",
+  "group": "relationship",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r2",
+  "group": "relationship",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r2",
+  "group": "relationship",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r2",
+  "group": "relationship",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r2",
+  "group": "relationship",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r2",
+  "group": "relationship",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r2",
+  "group": "relationship",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r2",
+  "group": "relationship",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r2",
+  "group": "relationship",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r2",
+  "group": "relationship",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r2",
+  "group": "relationship",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r2",
+  "group": "relationship",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r3",
+  "group": "relationship",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r3",
+  "group": "relationship",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r3",
+  "group": "relationship",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r3",
+  "group": "relationship",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r3",
+  "group": "relationship",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r3",
+  "group": "relationship",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r3",
+  "group": "relationship",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r3",
+  "group": "relationship",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r3",
+  "group": "relationship",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r3",
+  "group": "relationship",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r3",
+  "group": "relationship",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r3",
+  "group": "relationship",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r4",
+  "group": "relationship",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r4",
+  "group": "relationship",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r4",
+  "group": "relationship",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r4",
+  "group": "relationship",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r4",
+  "group": "relationship",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r4",
+  "group": "relationship",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r4",
+  "group": "relationship",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r4",
+  "group": "relationship",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r4",
+  "group": "relationship",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r4",
+  "group": "relationship",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r4",
+  "group": "relationship",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r4",
+  "group": "relationship",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r5",
+  "group": "relationship",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r5",
+  "group": "relationship",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r5",
+  "group": "relationship",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r5",
+  "group": "relationship",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r5",
+  "group": "relationship",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r5",
+  "group": "relationship",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r5",
+  "group": "relationship",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r5",
+  "group": "relationship",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r5",
+  "group": "relationship",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r5",
+  "group": "relationship",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "r5",
+  "group": "relationship",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "r5",
+  "group": "relationship",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s11",
+  "group": "settled",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s11",
+  "group": "settled",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s11",
+  "group": "settled",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s11",
+  "group": "settled",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s11",
+  "group": "settled",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s11",
+  "group": "settled",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s11",
+  "group": "settled",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s11",
+  "group": "settled",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s11",
+  "group": "settled",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s11",
+  "group": "settled",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s11",
+  "group": "settled",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s11",
+  "group": "settled",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s15",
+  "group": "settled",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s15",
+  "group": "settled",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s15",
+  "group": "settled",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s15",
+  "group": "settled",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s15",
+  "group": "settled",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s15",
+  "group": "settled",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s15",
+  "group": "settled",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s15",
+  "group": "settled",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s15",
+  "group": "settled",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s15",
+  "group": "settled",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s15",
+  "group": "settled",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s15",
+  "group": "settled",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s1",
+  "group": "settled",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s1",
+  "group": "settled",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s1",
+  "group": "settled",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s1",
+  "group": "settled",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s1",
+  "group": "settled",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s1",
+  "group": "settled",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s1",
+  "group": "settled",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s1",
+  "group": "settled",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s1",
+  "group": "settled",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s1",
+  "group": "settled",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s1",
+  "group": "settled",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s1",
+  "group": "settled",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s2",
+  "group": "settled",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s2",
+  "group": "settled",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s2",
+  "group": "settled",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s2",
+  "group": "settled",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s2",
+  "group": "settled",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s2",
+  "group": "settled",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s2",
+  "group": "settled",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s2",
+  "group": "settled",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s2",
+  "group": "settled",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s2",
+  "group": "settled",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s2",
+  "group": "settled",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s2",
+  "group": "settled",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s30",
+  "group": "settled",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s30",
+  "group": "settled",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s30",
+  "group": "settled",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s30",
+  "group": "settled",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s30",
+  "group": "settled",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s30",
+  "group": "settled",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s30",
+  "group": "settled",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s30",
+  "group": "settled",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s30",
+  "group": "settled",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s30",
+  "group": "settled",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s30",
+  "group": "settled",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s30",
+  "group": "settled",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s4",
+  "group": "settled",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s4",
+  "group": "settled",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s4",
+  "group": "settled",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s4",
+  "group": "settled",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s4",
+  "group": "settled",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s4",
+  "group": "settled",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s4",
+  "group": "settled",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s4",
+  "group": "settled",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s4",
+  "group": "settled",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s4",
+  "group": "settled",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s4",
+  "group": "settled",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s4",
+  "group": "settled",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s6",
+  "group": "settled",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s6",
+  "group": "settled",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s6",
+  "group": "settled",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s6",
+  "group": "settled",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s6",
+  "group": "settled",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s6",
+  "group": "settled",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s6",
+  "group": "settled",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s6",
+  "group": "settled",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s6",
+  "group": "settled",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s6",
+  "group": "settled",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s6",
+  "group": "settled",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s6",
+  "group": "settled",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s8",
+  "group": "settled",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s8",
+  "group": "settled",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s8",
+  "group": "settled",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s8",
+  "group": "settled",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s8",
+  "group": "settled",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s8",
+  "group": "settled",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s8",
+  "group": "settled",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s8",
+  "group": "settled",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "s8",
+  "group": "settled",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s8",
+  "group": "settled",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s8",
+  "group": "settled",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "s8",
+  "group": "settled",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u10",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u10",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u10",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u10",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u10",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u10",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u10",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u10",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u10",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u10",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u10",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u10",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u12",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u12",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u12",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u12",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u12",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u12",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u12",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u12",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u12",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u12",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u12",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u12",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u14",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u14",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u14",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u14",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u14",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u14",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u14",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u14",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u14",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u14",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u14",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u14",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u16",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u16",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u16",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u16",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u16",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u16",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u16",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u16",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u16",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u16",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u16",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u16",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u18",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u18",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u18",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u18",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u18",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u18",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u18",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u18",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u18",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u18",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u18",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u18",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u20",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u20",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u20",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u20",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u20",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u20",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u20",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u20",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u20",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u20",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u20",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u20",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u3",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u3",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u3",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u3",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u3",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u3",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u3",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u3",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u3",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": false
+ },
+ {
+  "key": "u3",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": false
+ },
+ {
+  "key": "u3",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u3",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u5",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u5",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u5",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u5",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u5",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u5",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u5",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u5",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u5",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u5",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u5",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u5",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u7",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u7",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u7",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u7",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u7",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u7",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u7",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u7",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u7",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u7",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u7",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u7",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u9",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u9",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u9",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u9",
+  "group": "uncertain",
+  "version": "levels",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u9",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u9",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "open",
+  "time": 2,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u9",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u9",
+  "group": "uncertain",
+  "version": "plain",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u9",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 1,
+  "stance": "fact",
+  "right": true
+ },
+ {
+  "key": "u9",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "open",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u9",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 1,
+  "stance": "uncertain",
+  "right": true
+ },
+ {
+  "key": "u9",
+  "group": "uncertain",
+  "version": "sources",
+  "way": "sure",
+  "time": 2,
+  "stance": "uncertain",
+  "right": true
+ }
+]
